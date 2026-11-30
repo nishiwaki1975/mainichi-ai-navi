@@ -24,11 +24,17 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-11-30 02:25",
+    "fetched_at_jst": "2026-11-30 12:10",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
+      {
+        "title": "秋篠宮皇嗣殿下のお誕生日に際してのご近況(令和8年)",
+        "summary": "",
+        "url": "https://www.gov-online.go.jp/imperial_family_channel/202611/video-327784.html",
+        "published_jst": "2026-11-30 00:00"
+      },
       {
         "title": "経済同友会80周年祝賀会-令和8年11月27日",
         "summary": "令和８年１１月２７日、高市総理は、都内で開催された経済同友会８０周年祝賀会に出席しました。",
@@ -52,43 +58,29 @@
         "summary": "",
         "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202611/video-327752.html",
         "published_jst": "2026-11-27 09:40"
-      },
-      {
-        "title": "中央防災会議-令和8年11月27日",
-        "summary": "令和８年１１月２７日、高市総理は、総理大臣官邸で第４７回中央防災会議を開催しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202611/video-327750.html",
-        "published_jst": "2026-11-27 09:00"
       }
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-11-29 11:51",
+    "fetched_at_jst": "2026-11-30 12:10",
     "items": [],
     "note": "現在掲載中の情報はありません",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-11-30 02:25",
+    "fetched_at_jst": "2026-11-30 12:10",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-11-29 17:00",
-    "overview": "日本付近は西高東低の気圧配置となっていますが、関東甲信地方は気圧の谷や湿った空気の影響を受けています。 東京地方は、晴れています。 ２９日は、西高東低の気圧配置となる見込みです。このため、晴れるでしょう。 ３０日は、高気圧に覆われるため、おおむね晴れるでしょう。",
+    "report_datetime": "2026-11-30 11:00",
+    "overview": "日本の南に中心を持つ高気圧に覆われていますが、関東甲信地方は湿った空気の影響を受けています。 東京地方は、晴れています。 ３０日は、高気圧に覆われるため、晴れるでしょう。 １２月１日は、引き続き高気圧に覆われるため、晴れる見込みです。",
     "today": {
       "date_label": "11月30日（月）",
       "weather_text": "晴れ",
-      "temp_min": 5,
-      "temp_max": 16,
+      "temp_min": 15,
+      "temp_max": 15,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 0
-        },
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
         {
           "label": "12〜18時",
           "pop": 0
@@ -100,34 +92,34 @@
       ],
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "セーターや厚手の上着がおすすめです。"
     },
     "tomorrow": {
       "date_label": "12月1日（火）",
       "weather_text": "晴れ",
-      "temp_min": 7,
-      "temp_max": 20,
-      "pop_max": 10,
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": null,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "12月5日（土）",
         "weather_text": "くもり 時々 晴れ",
-        "temp_min": 9,
-        "temp_max": 19,
+        "temp_min": 8,
+        "temp_max": 18,
         "pop_max": 30
       },
       {
         "date_label": "12月6日（日）",
         "weather_text": "くもり 一時 雨",
         "temp_min": 10,
-        "temp_max": 15,
+        "temp_max": 17,
         "pop_max": 50
       }
     ],
-    "weekend_advice": "土曜は最高19℃の予報です。日曜の朝は10℃まで冷え込むので、暖かい服装で。"
+    "weekend_advice": "土曜は最高18℃の予報です。日曜の朝は10℃まで冷え込むので、暖かい服装で。"
   }
 }
