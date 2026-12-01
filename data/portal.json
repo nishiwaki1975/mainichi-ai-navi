@@ -7,40 +7,40 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-01 19:26",
+    "fetched_at_jst": "2026-12-02 05:16",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
+        "title": "日本成長戦略会議-令和8年12月1日",
+        "summary": "令和８年１２月１日、高市総理は、総理大臣官邸で第１０回日本成長戦略会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327950.html",
+        "published_jst": "2026-12-01 16:40"
+      },
+      {
+        "title": "北方領土隣接地域振興対策根室管内市町連絡協議会による表敬-令和8年12月1日",
+        "summary": "令和８年１２月１日、高市総理は、総理大臣官邸で北方領土隣接地域振興対策根室管内市町連絡協議会による表敬を受けました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327935.html",
+        "published_jst": "2026-12-01 16:20"
+      },
+      {
+        "title": "自由民主党・人口戦略本部による提言申入れ-令和8年12月1日",
+        "summary": "令和８年１２月１日、高市総理は、総理大臣官邸で自由民主党・人口戦略本部による提言申入れを受けました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327928.html",
+        "published_jst": "2026-12-01 15:20"
+      },
+      {
+        "title": "アジア・アフリカ・アラブ55総会 高市総理ビデオメッセージ-令和8年12月1日",
+        "summary": "令和８年１２月１日、高市総理は、アジア・アフリカ・アラブ５５総会に、ビデオメッセージを発出しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327913.html",
+        "published_jst": "2026-12-01 10:00"
+      },
+      {
         "title": "ジャーベル・アラブ首長国連邦(UAE)産業・先端技術大臣兼日本担当特使による表敬-令和8年11月30日",
         "summary": "令和８年１１月３０日、高市総理は、総理大臣官邸でアラブ首長国連邦（ＵＡＥ）のスルタン・アル・ジャーベル産業・先端技術大臣兼日本担当特使による表敬を受けました。",
         "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202611/video-327877.html",
         "published_jst": "2026-11-30 16:30"
-      },
-      {
-        "title": "韓日議員連盟一行による表敬-令和8年11月30日",
-        "summary": "令和８年１１月３０日、高市総理は、総理大臣官邸で韓日議員連盟一行による表敬を受けました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202611/video-327863.html",
-        "published_jst": "2026-11-30 15:00"
-      },
-      {
-        "title": "政府与党連絡会議-令和8年11月30日",
-        "summary": "令和８年１１月３０日、高市総理は、総理大臣官邸で政府与党連絡会議に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202611/video-327847.html",
-        "published_jst": "2026-11-30 12:00"
-      },
-      {
-        "title": "その投稿、シェアする前に! 誹謗中傷や偽・誤情報との向き合いかた",
-        "summary": "インターネットの普及により生活が便利になった一方、SNSを中心に誹謗中傷や偽・誤情報が流通・拡散し、私たちの日々の生活に影響を及ぼすようになってきています。",
-        "url": "https://www.gov-online.go.jp/article/202611/radio-3837.html",
-        "published_jst": "2026-11-30 11:00"
-      },
-      {
-        "title": "あなたの命を守るマイナ救急(20秒)",
-        "summary": "ラジオCM「あなたの命を守るマイナ救急」についてご紹介しています。マイナ保険証１枚で医療情報を確認できます。常に持ち歩きましょう。政府広報",
-        "url": "https://www.gov-online.go.jp/media/commercials/202611/video-327517.html",
-        "published_jst": "2026-11-30 10:00"
       }
     ]
   },
@@ -52,36 +52,44 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-01 19:26",
+    "fetched_at_jst": "2026-12-02 05:16",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-01 17:00",
-    "overview": "関東甲信地方は、高気圧に緩やかに覆われています。一方、千島近海の低気圧から寒冷前線が東北南部付近にのびています。 東京地方は、晴れています。 １日は、高気圧に緩やかに覆われるため、晴れるでしょう。 ２日は、引き続き高気圧に覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れで昼前から曇りとなるでしょう。",
+    "report_datetime": "2026-12-02 05:00",
+    "overview": "本州付近は、高気圧に緩やかに覆われています。 東京地方は、晴れています。 ２日は、高気圧に緩やかに覆われますが、夜は関東の東を低気圧が北東へ進む見込みです。このため、晴れで昼前から曇りとなるでしょう。 ３日は、高気圧に緩やかに覆われますが、日本海から北海道付近へ進む低気圧からのびる寒冷前線が日本海を南下する見込みです。このため、晴れ時々曇りとなるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
     "today": {
-      "date_label": "12月1日（火）",
-      "weather_text": "晴れ",
-      "temp_min": null,
-      "temp_max": null,
+      "date_label": "12月2日（水）",
+      "weather_text": "晴れ 昼前 から くもり",
+      "temp_min": 17,
+      "temp_max": 17,
       "pops": [
         {
-          "label": "18〜24時",
+          "label": "6〜12時",
           "pop": 0
+        },
+        {
+          "label": "12〜18時",
+          "pop": 10
+        },
+        {
+          "label": "18〜24時",
+          "pop": 20
         }
       ],
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
     },
     "tomorrow": {
-      "date_label": "12月2日（水）",
-      "weather_text": "晴れ 昼前 から くもり",
-      "temp_min": null,
-      "temp_max": null,
-      "pop_max": null,
+      "date_label": "12月3日（木）",
+      "weather_text": "晴れ 時々 くもり",
+      "temp_min": 9,
+      "temp_max": 19,
+      "pop_max": 20,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
     },
     "weekend": [
       {
