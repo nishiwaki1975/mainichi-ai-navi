@@ -7,7 +7,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-02 05:16",
+    "fetched_at_jst": "2026-12-02 15:31",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -52,22 +52,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-02 05:16",
+    "fetched_at_jst": "2026-12-02 15:31",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-02 05:00",
-    "overview": "本州付近は、高気圧に緩やかに覆われています。 東京地方は、晴れています。 ２日は、高気圧に緩やかに覆われますが、夜は関東の東を低気圧が北東へ進む見込みです。このため、晴れで昼前から曇りとなるでしょう。 ３日は、高気圧に緩やかに覆われますが、日本海から北海道付近へ進む低気圧からのびる寒冷前線が日本海を南下する見込みです。このため、晴れ時々曇りとなるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
+    "report_datetime": "2026-12-02 11:00",
+    "overview": "本州付近は高気圧に緩やかに覆われていますが、関東甲信地方は湿った空気の影響を受けています。 東京地方は、曇りや晴れとなっています。 ２日は、湿った空気の影響を受けるでしょう。夜は関東の東を低気圧が北東へ進む見込みです。このため、曇りとなるでしょう。 ３日は、高気圧に緩やかに覆われますが、日本海から北海道付近へ進む低気圧からのびる寒冷前線が日本海を南下する見込みです。このため、晴れ時々曇りとなるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
     "today": {
       "date_label": "12月2日（水）",
-      "weather_text": "晴れ 昼前 から くもり",
-      "temp_min": 17,
-      "temp_max": 17,
+      "weather_text": "くもり",
+      "temp_min": 18,
+      "temp_max": 18,
       "pops": [
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
         {
           "label": "12〜18時",
           "pop": 10
@@ -84,12 +80,12 @@
     "tomorrow": {
       "date_label": "12月3日（木）",
       "weather_text": "晴れ 時々 くもり",
-      "temp_min": 9,
-      "temp_max": 19,
-      "pop_max": 20,
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": null,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
@@ -103,7 +99,7 @@
         "date_label": "12月6日（日）",
         "weather_text": "くもり 一時 雨",
         "temp_min": 9,
-        "temp_max": 17,
+        "temp_max": 19,
         "pop_max": 50
       }
     ],
