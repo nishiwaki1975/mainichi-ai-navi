@@ -7,11 +7,17 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-03 02:16",
+    "fetched_at_jst": "2026-12-03 10:26",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
+      {
+        "title": "GX実行会議-令和8年12月2日",
+        "summary": "令和８年１２月２日、高市総理は、総理大臣官邸で第１８回ＧＸ（グリーン・トランスフォーメーション）実行会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327987.html",
+        "published_jst": "2026-12-02 15:00"
+      },
       {
         "title": "日本成長戦略会議-令和8年12月1日",
         "summary": "令和８年１２月１日、高市総理は、総理大臣官邸で第１０回日本成長戦略会議を開催しました。",
@@ -35,12 +41,6 @@
         "summary": "令和８年１２月１日、高市総理は、アジア・アフリカ・アラブ５５総会に、ビデオメッセージを発出しました。",
         "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327913.html",
         "published_jst": "2026-12-01 10:00"
-      },
-      {
-        "title": "ジャーベル・アラブ首長国連邦(UAE)産業・先端技術大臣兼日本担当特使による表敬-令和8年11月30日",
-        "summary": "令和８年１１月３０日、高市総理は、総理大臣官邸でアラブ首長国連邦（ＵＡＥ）のスルタン・アル・ジャーベル産業・先端技術大臣兼日本担当特使による表敬を受けました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202611/video-327877.html",
-        "published_jst": "2026-11-30 16:30"
       }
     ]
   },
@@ -52,22 +52,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-03 02:16",
+    "fetched_at_jst": "2026-12-03 10:26",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-02 17:00",
-    "overview": "本州付近は高気圧に緩やかに覆われていますが、関東甲信地方は湿った空気の影響を受けています。 東京地方は、おおむね曇りで弱い雨の降っている所があります。 ２日は、湿った空気の影響を受けるでしょう。夜は関東の東を低気圧が北東へ進む見込みです。このため、曇りで、雨の降る所があるでしょう。 ３日は、高気圧に緩やかに覆われますが、日本海から北海道付近へ進む低気圧からのびる寒冷前線が日本海を南下する見込みです。このため、晴れ時々曇りとなるでしょう。",
+    "report_datetime": "2026-12-03 05:00",
+    "overview": "関東甲信地方は高気圧に緩やかに覆われていますが、関東の東に低気圧があって、湿った空気の影響を受けています。 東京地方は、曇りや晴れとなっています。 ３日は、高気圧に緩やかに覆われますが、日本海から北日本を進む低気圧からのびる寒冷前線が東日本に南下する見込みです。このため、曇り時々晴れとなるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 ４日は、はじめ西高東低の気圧配置となり、次第に高気圧に覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。",
     "today": {
       "date_label": "12月3日（木）",
-      "weather_text": "晴れ 時々 くもり",
-      "temp_min": 9,
+      "weather_text": "くもり 時々 晴れ",
+      "temp_min": 19,
       "temp_max": 19,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 10
-        },
         {
           "label": "6〜12時",
           "pop": 0
@@ -87,7 +83,7 @@
     },
     "tomorrow": {
       "date_label": "12月4日（金）",
-      "weather_text": "晴れ 時々 くもり",
+      "weather_text": "晴れ 昼過ぎ から 夕方 くもり",
       "temp_min": 9,
       "temp_max": 16,
       "pop_max": 10,
