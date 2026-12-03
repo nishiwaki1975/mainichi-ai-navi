@@ -7,7 +7,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-03 10:26",
+    "fetched_at_jst": "2026-12-03 19:57",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -52,26 +52,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-03 10:26",
+    "fetched_at_jst": "2026-12-03 19:57",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-03 05:00",
-    "overview": "関東甲信地方は高気圧に緩やかに覆われていますが、関東の東に低気圧があって、湿った空気の影響を受けています。 東京地方は、曇りや晴れとなっています。 ３日は、高気圧に緩やかに覆われますが、日本海から北日本を進む低気圧からのびる寒冷前線が東日本に南下する見込みです。このため、曇り時々晴れとなるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 ４日は、はじめ西高東低の気圧配置となり、次第に高気圧に覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。",
+    "report_datetime": "2026-12-03 17:00",
+    "overview": "津軽海峡付近の低気圧から寒冷前線が日本海にのび、関東甲信地方は湿った空気の影響を受けています。 東京地方は、おおむね曇りとなっています。 ３日は、寒冷前線が本州を通過し、次第に高気圧に緩やかに覆われる見込みです。このため、曇りで夜遅くは晴れとなるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。 ４日は、はじめ西高東低の気圧配置となり、次第に高気圧に覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れで昼過ぎから夕方は曇りとなるでしょう。",
     "today": {
       "date_label": "12月3日（木）",
-      "weather_text": "くもり 時々 晴れ",
-      "temp_min": 19,
-      "temp_max": 19,
+      "weather_text": "くもり 夜遅く 晴れ",
+      "temp_min": null,
+      "temp_max": null,
       "pops": [
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
-        {
-          "label": "12〜18時",
-          "pop": 10
-        },
         {
           "label": "18〜24時",
           "pop": 10
@@ -79,25 +71,25 @@
       ],
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "tomorrow": {
       "date_label": "12月4日（金）",
       "weather_text": "晴れ 昼過ぎ から 夕方 くもり",
-      "temp_min": 9,
-      "temp_max": 16,
-      "pop_max": 10,
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": null,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "12月5日（土）",
-        "weather_text": "くもり 時々 晴れ",
-        "temp_min": 8,
-        "temp_max": 18,
-        "pop_max": 30
+        "weather_text": "晴れ",
+        "temp_min": 7,
+        "temp_max": 17,
+        "pop_max": 10
       },
       {
         "date_label": "12月6日（日）",
@@ -107,6 +99,6 @@
         "pop_max": 50
       }
     ],
-    "weekend_advice": "土曜は最高18℃の予報です。日曜の朝は9℃まで冷え込むので、暖かい服装で。"
+    "weekend_advice": "土曜は最高17℃の予報です。日曜の朝は9℃まで冷え込むので、暖かい服装で。"
   }
 }
