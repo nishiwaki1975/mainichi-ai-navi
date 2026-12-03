@@ -7,81 +7,89 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-03 19:57",
+    "fetched_at_jst": "2026-12-04 06:22",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
-        "title": "GX実行会議-令和8年12月2日",
-        "summary": "令和８年１２月２日、高市総理は、総理大臣官邸で第１８回ＧＸ（グリーン・トランスフォーメーション）実行会議を開催しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327987.html",
-        "published_jst": "2026-12-02 15:00"
+        "title": "経済財政諮問会議-令和8年12月3日",
+        "summary": "令和８年１２月３日、高市総理は、総理大臣官邸で令和８年第１８回経済財政諮問会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328061.html",
+        "published_jst": "2026-12-03 18:00"
       },
       {
-        "title": "日本成長戦略会議-令和8年12月1日",
-        "summary": "令和８年１２月１日、高市総理は、総理大臣官邸で第１０回日本成長戦略会議を開催しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327950.html",
-        "published_jst": "2026-12-01 16:40"
+        "title": "ニューレジリエンスフォーラムによる申入れ-令和8年12月3日",
+        "summary": "令和８年１２月３日、高市総理は、総理大臣官邸ニューレジリエンスフォーラムによる申入れを受けました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328044.html",
+        "published_jst": "2026-12-03 15:00"
       },
       {
-        "title": "北方領土隣接地域振興対策根室管内市町連絡協議会による表敬-令和8年12月1日",
-        "summary": "令和８年１２月１日、高市総理は、総理大臣官邸で北方領土隣接地域振興対策根室管内市町連絡協議会による表敬を受けました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327935.html",
-        "published_jst": "2026-12-01 16:20"
+        "title": "自由民主党・地域包括ケアシステム・介護推進議員連盟による提言手交-令和8年12月3日",
+        "summary": "令和８年１２月３日、高市総理は、総理大臣官邸で自由民主党・地域包括ケアシステム・介護推進議員連盟による提言を受け取りました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328036.html",
+        "published_jst": "2026-12-03 13:50"
       },
       {
-        "title": "自由民主党・人口戦略本部による提言申入れ-令和8年12月1日",
-        "summary": "令和８年１２月１日、高市総理は、総理大臣官邸で自由民主党・人口戦略本部による提言申入れを受けました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327928.html",
-        "published_jst": "2026-12-01 15:20"
+        "title": "自由民主党・日本維新の会 行政改革に関する提言手交-令和8年12月3日",
+        "summary": "令和８年１２月３日、高市総理は、総理大臣官邸で自由民主党・日本維新の会 行政改革に関する提言を受け取りました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328012.html",
+        "published_jst": "2026-12-03 11:00"
       },
       {
-        "title": "アジア・アフリカ・アラブ55総会 高市総理ビデオメッセージ-令和8年12月1日",
-        "summary": "令和８年１２月１日、高市総理は、アジア・アフリカ・アラブ５５総会に、ビデオメッセージを発出しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-327913.html",
-        "published_jst": "2026-12-01 10:00"
+        "title": "今すぐ身につけたい!ネットリテラシー",
+        "summary": "インターネットを通じて、誰もが手軽に情報を入手し、発信できる時代。様々な情報があふれる中で重要になっているのが、ネット上の情報を見極め、適切に判断して使う力「ネットリテラシー」です。",
+        "url": "https://www.gov-online.go.jp/article/202612/tv-6695.html",
+        "published_jst": "2026-12-03 10:00"
       }
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-03 02:16",
+    "fetched_at_jst": "2026-12-04 06:22",
     "items": [],
     "note": "現在掲載中の情報はありません",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-03 19:57",
+    "fetched_at_jst": "2026-12-04 06:22",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-03 17:00",
-    "overview": "津軽海峡付近の低気圧から寒冷前線が日本海にのび、関東甲信地方は湿った空気の影響を受けています。 東京地方は、おおむね曇りとなっています。 ３日は、寒冷前線が本州を通過し、次第に高気圧に緩やかに覆われる見込みです。このため、曇りで夜遅くは晴れとなるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。 ４日は、はじめ西高東低の気圧配置となり、次第に高気圧に覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れで昼過ぎから夕方は曇りとなるでしょう。",
+    "report_datetime": "2026-12-04 05:00",
+    "overview": "東日本は西高東低の気圧配置となっています。 東京地方は、晴れています。 ４日は、はじめ西高東低の気圧配置となり、次第に高気圧に覆われる見込みです。このため、晴れるでしょう。 ５日は、引き続き高気圧に覆われる見込みです。このため、晴れるでしょう。",
     "today": {
-      "date_label": "12月3日（木）",
-      "weather_text": "くもり 夜遅く 晴れ",
-      "temp_min": null,
-      "temp_max": null,
+      "date_label": "12月4日（金）",
+      "weather_text": "晴れ",
+      "temp_min": 15,
+      "temp_max": 16,
       "pops": [
         {
+          "label": "6〜12時",
+          "pop": 0
+        },
+        {
+          "label": "12〜18時",
+          "pop": 0
+        },
+        {
           "label": "18〜24時",
-          "pop": 10
+          "pop": 0
         }
       ],
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
     },
     "tomorrow": {
-      "date_label": "12月4日（金）",
-      "weather_text": "晴れ 昼過ぎ から 夕方 くもり",
-      "temp_min": null,
-      "temp_max": null,
-      "pop_max": null,
+      "date_label": "12月5日（土）",
+      "weather_text": "晴れ",
+      "temp_min": 7,
+      "temp_max": 17,
+      "pop_max": 10,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
     },
     "weekend": [
       {
