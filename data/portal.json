@@ -7,7 +7,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-04 06:22",
+    "fetched_at_jst": "2026-12-04 12:48",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -52,22 +52,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-04 06:22",
+    "fetched_at_jst": "2026-12-04 12:48",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-04 05:00",
-    "overview": "東日本は西高東低の気圧配置となっています。 東京地方は、晴れています。 ４日は、はじめ西高東低の気圧配置となり、次第に高気圧に覆われる見込みです。このため、晴れるでしょう。 ５日は、引き続き高気圧に覆われる見込みです。このため、晴れるでしょう。",
+    "report_datetime": "2026-12-04 11:00",
+    "overview": "関東甲信地方は、高気圧に緩やかに覆われています。 東京地方は、晴れています。 ４日は、高気圧に覆われる見込みです。このため、晴れるでしょう。 ５日は、引き続き高気圧に覆われる見込みです。このため、晴れるでしょう。",
     "today": {
       "date_label": "12月4日（金）",
       "weather_text": "晴れ",
-      "temp_min": 15,
+      "temp_min": 16,
       "temp_max": 16,
       "pops": [
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
         {
           "label": "12〜18時",
           "pop": 0
@@ -84,20 +80,20 @@
     "tomorrow": {
       "date_label": "12月5日（土）",
       "weather_text": "晴れ",
-      "temp_min": 7,
-      "temp_max": 17,
-      "pop_max": 10,
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": null,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "12月5日（土）",
         "weather_text": "晴れ",
-        "temp_min": 7,
-        "temp_max": 17,
-        "pop_max": 10
+        "temp_min": null,
+        "temp_max": null,
+        "pop_max": null
       },
       {
         "date_label": "12月6日（日）",
