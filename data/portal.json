@@ -7,7 +7,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-05 12:22",
+    "fetched_at_jst": "2026-12-05 20:24",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -52,22 +52,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-05 12:22",
+    "fetched_at_jst": "2026-12-05 20:24",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-05 11:00",
-    "overview": "関東甲信地方は、高気圧に緩やかに覆われていますが、伊豆諸島付近は気圧の谷となっています。 東京地方は、晴れています。 ５日は、高気圧に覆われますが、前線が夜には山陰沖にのび、次第に湿った空気の影響を受ける見込みです。このため、晴れで夜は曇りとなるでしょう。 ６日は、前線や低気圧の影響を受ける見込みです。このため、曇りで朝から昼前は雨となるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
+    "report_datetime": "2026-12-05 17:00",
+    "overview": "関東甲信地方は、高気圧に緩やかに覆われています。 東京地方は、晴れています。 ５日は、高気圧に緩やかに覆われますが、前線が夜には山陰沖にのび、次第に湿った空気の影響を受ける見込みです。このため、晴れで夜は曇りとなるでしょう。 ６日は、前線や低気圧の影響を受ける見込みです。このため、曇りで明け方から朝は雨となるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
     "today": {
       "date_label": "12月5日（土）",
       "weather_text": "晴れ 夜 くもり",
-      "temp_min": 18,
-      "temp_max": 18,
+      "temp_min": null,
+      "temp_max": null,
       "pops": [
-        {
-          "label": "12〜18時",
-          "pop": 0
-        },
         {
           "label": "18〜24時",
           "pop": 10
@@ -75,11 +71,11 @@
       ],
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "tomorrow": {
       "date_label": "12月6日（日）",
-      "weather_text": "くもり 朝 から 昼前 雨",
+      "weather_text": "くもり 明け方 から 朝 雨",
       "temp_min": null,
       "temp_max": null,
       "pop_max": null,
@@ -90,7 +86,7 @@
     "weekend": [
       {
         "date_label": "12月6日（日）",
-        "weather_text": "くもり 朝 から 昼前 雨",
+        "weather_text": "くもり 明け方 から 朝 雨",
         "temp_min": null,
         "temp_max": null,
         "pop_max": null
