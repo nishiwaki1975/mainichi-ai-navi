@@ -7,11 +7,17 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-05 02:41",
+    "fetched_at_jst": "2026-12-05 12:22",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
+      {
+        "title": "行政改革推進会議-令和8年12月4日",
+        "summary": "令和８年１２月４日、高市総理は、総理大臣官邸で第６回行政改革推進会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328069.html",
+        "published_jst": "2026-12-04 08:30"
+      },
       {
         "title": "経済財政諮問会議-令和8年12月3日",
         "summary": "令和８年１２月３日、高市総理は、総理大臣官邸で令和８年第１８回経済財政諮問会議を開催しました。",
@@ -35,43 +41,29 @@
         "summary": "令和８年１２月３日、高市総理は、総理大臣官邸で自由民主党・日本維新の会 行政改革に関する提言を受け取りました。",
         "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328012.html",
         "published_jst": "2026-12-03 11:00"
-      },
-      {
-        "title": "今すぐ身につけたい!ネットリテラシー",
-        "summary": "インターネットを通じて、誰もが手軽に情報を入手し、発信できる時代。様々な情報があふれる中で重要になっているのが、ネット上の情報を見極め、適切に判断して使う力「ネットリテラシー」です。",
-        "url": "https://www.gov-online.go.jp/article/202612/tv-6695.html",
-        "published_jst": "2026-12-03 10:00"
       }
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-04 19:56",
+    "fetched_at_jst": "2026-12-05 12:22",
     "items": [],
     "note": "現在掲載中の情報はありません",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-05 02:41",
+    "fetched_at_jst": "2026-12-05 12:22",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-04 20:00",
-    "overview": "関東甲信地方は、高気圧に覆われています。 東京地方は、晴れています。 ４日は、高気圧に覆われる見込みです。このため、晴れるでしょう。 ５日は、引き続き高気圧に覆われる見込みです。このため、晴れるでしょう。",
+    "report_datetime": "2026-12-05 11:00",
+    "overview": "関東甲信地方は、高気圧に緩やかに覆われていますが、伊豆諸島付近は気圧の谷となっています。 東京地方は、晴れています。 ５日は、高気圧に覆われますが、前線が夜には山陰沖にのび、次第に湿った空気の影響を受ける見込みです。このため、晴れで夜は曇りとなるでしょう。 ６日は、前線や低気圧の影響を受ける見込みです。このため、曇りで朝から昼前は雨となるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
     "today": {
       "date_label": "12月5日（土）",
-      "weather_text": "晴れ",
-      "temp_min": 7,
-      "temp_max": 17,
+      "weather_text": "晴れ 夜 くもり",
+      "temp_min": 18,
+      "temp_max": 18,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 0
-        },
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
         {
           "label": "12〜18時",
           "pop": 0
@@ -87,28 +79,21 @@
     },
     "tomorrow": {
       "date_label": "12月6日（日）",
-      "weather_text": "くもり 一時 雨",
-      "temp_min": 9,
-      "temp_max": 19,
-      "pop_max": 50,
-      "umbrella": "傘が必要です",
+      "weather_text": "くもり 朝 から 昼前 雨",
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": null,
+      "umbrella": "傘はほぼ不要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
-        "date_label": "12月5日（土）",
-        "weather_text": "晴れ",
+        "date_label": "12月6日（日）",
+        "weather_text": "くもり 朝 から 昼前 雨",
         "temp_min": null,
         "temp_max": null,
         "pop_max": null
-      },
-      {
-        "date_label": "12月6日（日）",
-        "weather_text": "くもり 一時 雨",
-        "temp_min": 9,
-        "temp_max": 19,
-        "pop_max": 50
       }
     ],
     "weekend_advice": "土曜は最高17℃の予報です。日曜の朝は9℃まで冷え込むので、暖かい服装で。"
