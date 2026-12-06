@@ -78,11 +78,21 @@ def fetch(url, timeout=25):
 
 
 def advice(weather_text, pop_max, temp_max):
-    rainy = pop_max >= 50 or "雨" in weather_text
-    umbrella = "傘が必要です" if pop_max >= 50 else ("折りたたみ傘があると安心です" if pop_max >= 30 else "傘はほぼ不要です")
+    rain_in_forecast = "雨" in weather_text
+    high_pop = pop_max is not None and pop_max >= 50
+    moderate_pop = pop_max is not None and pop_max >= 30
+    rainy = high_pop or rain_in_forecast
+    if high_pop:
+        umbrella = "傘が必要です"
+    elif moderate_pop or rain_in_forecast:
+        umbrella = "折りたたみ傘があると安心です"
+    elif pop_max is None:
+        umbrella = "お出かけ前に最新の予報を確認してください"
+    else:
+        umbrella = "傘はほぼ不要です"
     if rainy:
         laundry = "外干しはおすすめしません。部屋干しが安心です"
-    elif pop_max >= 30:
+    elif moderate_pop:
         laundry = "午前中の早めの時間に干すのがおすすめです"
     else:
         laundry = "洗濯物がよく乾きそうです"
@@ -132,7 +142,7 @@ def parse_weather(raw, today_date):
     slots = []
     for hour, label in [(0, "0〜6時"), (6, "6〜12時"), (12, "12〜18時"), (18, "18〜24時")]:
         key = next((t for t in pop_by_time if t.startswith(f"{today_iso}T{hour:02d}:")), None)
-        if key is not None and pop_by_time[key] != "":
+        if key is not None and pop_by_time[key] not in (None, ""):
             slots.append({"label": label, "pop": int(pop_by_time[key])})
 
     # 今日の気温 (地点予報): timeDefines の日付が「今日」の値だけを使う。
@@ -158,12 +168,12 @@ def parse_weather(raw, today_date):
             "weather_text": weather_by_date.get(iso) or CODE_TEXT.get(codes.get(iso, ""), ""),
             "temp_min": int(tmins[iso]) if tmins.get(iso) else None,
             "temp_max": int(tmaxs[iso]) if tmaxs.get(iso) else None,
-            "pop_max": int(wpops[iso]) if wpops.get(iso) else None,
+            "pop_max": int(wpops[iso]) if wpops.get(iso) not in (None, "") else None,
         }
 
     pop_max_today = max([s["pop"] for s in slots], default=None)
     if pop_max_today is None:
-        pop_max_today = day_data(today_iso)["pop_max"] or 0
+        pop_max_today = day_data(today_iso)["pop_max"]
     if temp_min is None or temp_max is None:
         d0 = day_data(today_iso)
         temp_min = temp_min if temp_min is not None else d0["temp_min"]
@@ -179,9 +189,11 @@ def parse_weather(raw, today_date):
         "umbrella": u, "laundry": l, "clothing": c,
     }
     tmr = day_data(tomorrow_iso)
-    if weather_by_date.get(tomorrow_iso):
-        tmr["weather_text"] = weather_by_date[tomorrow_iso]
-    u2, l2, c2 = advice(tmr["weather_text"], tmr["pop_max"] or 0, tmr["temp_max"])
+    tmr["pop_max"] = max(
+        (int(v) for t, v in pop_by_time.items() if t[:10] == tomorrow_iso and v not in (None, "")),
+        default=tmr["pop_max"],
+    )
+    u2, l2, c2 = advice(tmr["weather_text"], tmr["pop_max"], tmr["temp_max"])
     tomorrow = {
         "date_label": date_label(tomorrow_iso),
         "weather_text": tmr["weather_text"].replace("　", " "),
