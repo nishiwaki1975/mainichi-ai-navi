@@ -82,11 +82,12 @@
 <script>
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tv = v => (v === null || v === undefined || v === '') ? '―' : v;
+const popText = v => (v == null || v === '') ? '不明' : `最大${esc(v)}%`;
 function staleBox(stale){ return stale ? '<div class="stale">⚠ 新しい情報を取得できなかったため、前回の情報を表示しています（古い情報です）。</div>' : ''; }
 function weatherHtml(w){
   const t = w.today, tm = w.tomorrow;
   const pops = (t.pops||[]).map(p=>`<span>${esc(p.label)} ${p.pop}%</span>`).join('');
-  const weekend = (w.weekend||[]).map(d=>`<article class="item"><h3>${esc(d.date_label)}：${esc(d.weather_text)}</h3><p>最高 ${tv(d.temp_max)}℃ ／ 最低 ${tv(d.temp_min)}℃、降水確率 最大${tv(d.pop_max)}%</p></article>`).join('');
+  const weekend = (w.weekend||[]).map(d=>`<article class="item"><h3>${esc(d.date_label)}：${esc(d.weather_text)}</h3><p>最高 ${tv(d.temp_max)}℃ ／ 最低 ${tv(d.temp_min)}℃、降水確率 ${popText(d.pop_max)}</p></article>`).join('');
   return `<section class="card" data-sec="weather"><h2>🌤 今日の天気（東京）</h2>
     <div class="meta">取得日時：${esc(w.fetched_at_jst)}（日本時間）／出典：<a href="${esc(w.source_url)}" rel="noopener">${esc(w.source_name)}</a>（発表 ${esc(w.report_datetime)}）※気象庁の公式データを加工して作成しています</div>
     ${staleBox(w.stale)}
@@ -98,7 +99,7 @@ function weatherHtml(w){
       <div>🧺 洗濯：${esc(t.laundry)}</div>
     </div>
     <article class="item"><h3>明日 ${esc(tm.date_label)}：${esc(tm.weather_text)}</h3>
-    <p>最高 ${tv(tm.temp_max)}℃ ／ 最低 ${tv(tm.temp_min)}℃、降水確率 最大${tv(tm.pop_max)}%　☂ ${esc(tm.umbrella)}　🧺 ${esc(tm.laundry)}</p></article>
+    <p>最高 ${tv(tm.temp_max)}℃ ／ 最低 ${tv(tm.temp_min)}℃、降水確率 ${popText(tm.pop_max)}　☂ ${esc(tm.umbrella)}　🧺 ${esc(tm.laundry)}</p></article>
     <h3 style="margin:14px 0 4px">週末の天気</h3>${weekend}
     <p>${esc(w.weekend_advice||'')}</p></section>`;
 }
