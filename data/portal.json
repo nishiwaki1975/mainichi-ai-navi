@@ -1,13 +1,13 @@
 {
   "deals": {
-    "fetched_at_jst": "2026-12-06 23:20",
+    "fetched_at_jst": "2026-12-06 23:24",
     "items": [],
     "note": "現在掲載中の情報はありません",
     "stale": false
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-06 23:20",
+    "fetched_at_jst": "2026-12-06 23:24",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -45,14 +45,14 @@
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-06 23:20",
+    "fetched_at_jst": "2026-12-06 23:24",
     "items": [],
     "note": "現在掲載中の情報はありません",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-06 23:20",
+    "fetched_at_jst": "2026-12-06 23:24",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
