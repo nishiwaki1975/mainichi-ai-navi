@@ -7,7 +7,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-06 23:24",
+    "fetched_at_jst": "2026-12-07 02:38",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -52,36 +52,48 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-06 23:24",
+    "fetched_at_jst": "2026-12-07 02:38",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
     "report_datetime": "2026-12-06 22:00",
     "overview": "前線が華中から西日本と東日本を通って日本の東にのびています。 東京地方は、曇りで雨の降っている所があります。 ６日は、前線が伊豆諸島付近に南下し、湿った空気の影響を受ける見込みです。このため、曇りで雨の降る所があるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 ７日は、前線が伊豆諸島付近に停滞し、湿った空気の影響を受ける見込みです。このため、雨で昼前から時々曇りとなるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。",
     "today": {
-      "date_label": "12月6日（日）",
-      "weather_text": "くもり 所により 雨",
-      "temp_min": null,
-      "temp_max": null,
-      "pops": [
-        {
-          "label": "18〜24時",
-          "pop": 40
-        }
-      ],
-      "umbrella": "折りたたみ傘があると安心です",
-      "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
-    },
-    "tomorrow": {
       "date_label": "12月7日（月）",
       "weather_text": "雨 昼前 から 時々 くもり",
-      "temp_min": null,
-      "temp_max": null,
+      "temp_min": 12,
+      "temp_max": 14,
+      "pops": [
+        {
+          "label": "0〜6時",
+          "pop": 70
+        },
+        {
+          "label": "6〜12時",
+          "pop": 50
+        },
+        {
+          "label": "12〜18時",
+          "pop": 50
+        },
+        {
+          "label": "18〜24時",
+          "pop": 50
+        }
+      ],
+      "umbrella": "傘が必要です",
+      "laundry": "外干しはおすすめしません。部屋干しが安心です",
+      "clothing": "セーターや厚手の上着がおすすめです。"
+    },
+    "tomorrow": {
+      "date_label": "12月8日（火）",
+      "weather_text": "くもり 一時 雨",
+      "temp_min": 10,
+      "temp_max": 17,
       "pop_max": 70,
       "umbrella": "傘が必要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
     },
     "weekend": [
       {
