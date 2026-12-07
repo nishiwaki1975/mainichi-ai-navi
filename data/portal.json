@@ -7,7 +7,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-07 12:01",
+    "fetched_at_jst": "2026-12-07 21:31",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -52,34 +52,30 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-07 12:01",
+    "fetched_at_jst": "2026-12-07 21:31",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-07 11:00",
-    "overview": "前線が華中から西日本と伊豆諸島付近を通って日本の東にのびています。 東京地方は、曇りや雨となっています。 ７日は、前線が伊豆諸島付近に停滞し、湿った空気の影響を受ける見込みです。このため、曇り時々雨となるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 ８日は、前線や低気圧の影響を受ける見込みです。このため、曇りで明け方まで雨となるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
+    "report_datetime": "2026-12-07 17:00",
+    "overview": "前線が華中から西日本と伊豆諸島付近を通って日本の東にのびています。 東京地方は、雨や曇りとなっています。 ７日は、前線が伊豆諸島付近に停滞し、湿った空気の影響を受ける見込みです。このため、雨時々曇りとなるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。 ８日は、前線や低気圧の影響を受ける見込みです。このため、曇りで朝晩は雨となるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。",
     "today": {
       "date_label": "12月7日（月）",
-      "weather_text": "くもり 時々 雨",
-      "temp_min": 14,
-      "temp_max": 14,
+      "weather_text": "雨 夜のはじめ頃 くもり",
+      "temp_min": null,
+      "temp_max": null,
       "pops": [
         {
-          "label": "12〜18時",
-          "pop": 40
-        },
-        {
           "label": "18〜24時",
-          "pop": 60
+          "pop": 70
         }
       ],
       "umbrella": "傘が必要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "セーターや厚手の上着がおすすめです。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "tomorrow": {
       "date_label": "12月8日（火）",
-      "weather_text": "くもり 明け方 まで 雨",
+      "weather_text": "くもり 朝晩 雨",
       "temp_min": null,
       "temp_max": null,
       "pop_max": 80,
