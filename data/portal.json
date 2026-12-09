@@ -1,103 +1,153 @@
 {
   "deals": {
-    "fetched_at_jst": "2026-12-08 16:58",
-    "items": [],
-    "note": "現在掲載中の情報はありません",
+    "fetched_at_jst": "2026-12-09 12:22",
+    "items": [
+      {
+        "title": "東京アプリ生活応援事業",
+        "store": "東京都（東京アプリ）",
+        "period_label": "2026年2月2日〜2027年4月1日",
+        "detail": "東京都に住民登録のある15歳以上の方が対象。東京アプリでマイナンバーカードによる本人確認と申込みをすると、東京ポイント11,000ptが付与されます。PayPayポイントやdポイントなどへの交換もできます。",
+        "url": "https://www.tokyoapp.metro.tokyo.lg.jp/tokyoapp-seikatsu-support/",
+        "end_date": "2027-04-01"
+      },
+      {
+        "title": "ナカペイ 15%ポイント還元キャンペーン",
+        "store": "中野区デジタル地域通貨「ナカペイ」",
+        "period_label": "2026年11月4日〜2027年1月31日",
+        "detail": "チャージ額の15%をポイント還元（上限3,000pt、チャージ2万円で上限到達）。事前申込は不要で、区民以外の方も対象です。予算の上限に達した場合は、期間中でも終了することがあります。",
+        "url": "https://www.city.tokyo-nakano.lg.jp/kurashi/soudan/nakapay/nakapay.html",
+        "end_date": "2027-01-31"
+      }
+    ],
+    "note": "出典ページの公開を2026年12月09日に確認（2/2件到達）",
     "stale": false
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-09 06:07",
+    "fetched_at_jst": "2026-12-06 23:20",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
-        "title": "皇后陛下のお誕生日に際してのご近況(令和8年)",
-        "summary": "皇后陛下は12月9日、63歳のお誕生日をお迎えになりました。お誕生日に際して、皇后陛下のご近況を紹介します。",
-        "url": "https://www.gov-online.go.jp/imperial_family_channel/202612/video-328207.html",
-        "published_jst": "2026-12-09 00:00"
+        "title": "行政改革推進会議-令和8年12月4日",
+        "summary": "令和８年１２月４日、高市総理は、総理大臣官邸で第６回行政改革推進会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328069.html",
+        "published_jst": "2026-12-04 08:30"
       },
       {
-        "title": "GZEROサミット 高市総理ビデオメッセージ-令和8年12月8日",
-        "summary": "令和８年１２月８日、高市総理は、ＧＺＥＲＯサミットに、ビデオメッセージを発出しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328178.html",
-        "published_jst": "2026-12-08 19:00"
+        "title": "経済財政諮問会議-令和8年12月3日",
+        "summary": "令和８年１２月３日、高市総理は、総理大臣官邸で令和８年第１８回経済財政諮問会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328061.html",
+        "published_jst": "2026-12-03 18:00"
       },
       {
-        "title": "日本成長戦略会議-令和8年12月8日",
-        "summary": "令和８年１２月８日、高市総理は、総理大臣官邸で第１１回日本成長戦略会議を開催しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328160.html",
-        "published_jst": "2026-12-08 16:30"
+        "title": "ニューレジリエンスフォーラムによる申入れ-令和8年12月3日",
+        "summary": "令和８年１２月３日、高市総理は、総理大臣官邸ニューレジリエンスフォーラムによる申入れを受けました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328044.html",
+        "published_jst": "2026-12-03 15:00"
       },
       {
-        "title": "AI・デジタル改革推進会議-令和8年12月7日",
-        "summary": "",
-        "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328154.html",
-        "published_jst": "2026-12-07 16:30"
+        "title": "自由民主党・地域包括ケアシステム・介護推進議員連盟による提言手交-令和8年12月3日",
+        "summary": "令和８年１２月３日、高市総理は、総理大臣官邸で自由民主党・地域包括ケアシステム・介護推進議員連盟による提言を受け取りました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328036.html",
+        "published_jst": "2026-12-03 13:50"
       },
       {
-        "title": "マイナアプリでマイナンバーカードがもっと身近に!",
-        "summary": "マイナンバーカードの機能をスマホに追加する「マイナアプリ」。令和8年（2026年）8月「マイナポータルアプリ」がアップデートされ、本人確認に必要なデジタル認証アプリの機能も加わり、より使いやすくなりました。",
-        "url": "https://www.gov-online.go.jp/useful/202612/video-328129.html",
-        "published_jst": "2026-12-07 11:08"
+        "title": "自由民主党・日本維新の会 行政改革に関する提言手交-令和8年12月3日",
+        "summary": "令和８年１２月３日、高市総理は、総理大臣官邸で自由民主党・日本維新の会 行政改革に関する提言を受け取りました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328012.html",
+        "published_jst": "2026-12-03 11:00"
       }
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-08 16:26",
-    "items": [],
-    "note": "現在掲載中の情報はありません",
+    "fetched_at_jst": "2026-12-09 12:22",
+    "items": [
+      {
+        "title": "武蔵村山ドリームフェスタ2026 with ロハスパーク",
+        "date_label": "12月12日（土）・13日（日）",
+        "time_label": "10:00〜19:00（ロハスパークは17:00まで）",
+        "place": "イオンモールむさし村山 つむぐ広場・つむぐホール（武蔵村山市）",
+        "fee_label": "入場無料（一部コンテンツは有料）",
+        "note": "ハンドメイドマルシェ「ロハスパーク」（約70店舗）とグルメイベント「ハイカロリーフェス」が同時開催。ステージや働く車の展示など、家族で楽しめる冬のお祭りです。",
+        "url": "https://mmdreamfesta.com/",
+        "end_date": "2026-12-13"
+      },
+      {
+        "title": "丸の内イルミネーション2026",
+        "date_label": "2026年11月12日（木）〜2027年2月14日（日）",
+        "time_label": "点灯 16:00〜23:00（12月は24:00まで）",
+        "place": "丸の内仲通り・行幸通りほか（千代田区）",
+        "fee_label": "無料",
+        "note": "約1.2kmの街路樹がシャンパンゴールドに輝く、25回目の冬の恒例イベント。12月25日までは「ハリー・ポッター」の装飾スポットも登場します。",
+        "url": "https://www.marunouchi.com/lp/brightholiday2026/",
+        "end_date": "2027-02-14"
+      },
+      {
+        "title": "六本木ヒルズ けやき坂イルミネーション「SNOW＆BLUE」",
+        "date_label": "2026年11月5日（木）〜12月25日（金）",
+        "time_label": "点灯 17:00〜22:00",
+        "place": "六本木けやき坂通り（港区）",
+        "fee_label": "無料",
+        "note": "約400mの並木道を約97万灯のLEDが白と青に彩ります。期間中は周辺が大変混雑するため、公共交通機関の利用が案内されています。",
+        "url": "https://www.roppongihills.com/sp/christmashills/102/",
+        "end_date": "2026-12-25"
+      },
+      {
+        "title": "MIDTOWN CHRISTMAS 2026",
+        "date_label": "2026年11月26日（木）〜12月25日（金）",
+        "time_label": "点灯 17:00〜23:00",
+        "place": "東京ミッドタウン ミッドタウン・ガーデン（港区）",
+        "fee_label": "無料（一部コンテンツは有料）",
+        "note": "しゃぼん玉が舞うイルミネーションショーは12月20日まで。「光の散歩道」は2027年2月23日まで楽しめます。",
+        "url": "https://www.tokyo-midtown.com/jp/news/upload/pressrelease_261007.pdf",
+        "end_date": "2026-12-25"
+      }
+    ],
+    "note": "出典ページの公開を2026年12月09日に確認（4/4件到達）",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-09 06:07",
+    "fetched_at_jst": "2026-12-06 23:20",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-09 05:00",
-    "overview": "日本のはるか東の低気圧から、前線が日本の南を通って東シナ海にのびています。 東京地方は、雨や曇りとなっています。 ９日は、前線が日本の南に停滞し、気圧の谷や湿った空気の影響を受ける見込みです。このため、雨時々曇りとなるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 １０日は、前線や低気圧の影響を受ける見込みです。このため、雨時々曇りとなるでしょう。",
+    "report_datetime": "2026-12-06 22:00",
+    "overview": "前線が華中から西日本と東日本を通って日本の東にのびています。 東京地方は、曇りで雨の降っている所があります。 ６日は、前線が伊豆諸島付近に南下し、湿った空気の影響を受ける見込みです。このため、曇りで雨の降る所があるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 ７日は、前線が伊豆諸島付近に停滞し、湿った空気の影響を受ける見込みです。このため、雨で昼前から時々曇りとなるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。",
     "today": {
-      "date_label": "12月9日（水）",
-      "weather_text": "雨 時々 くもり",
-      "temp_min": 12,
-      "temp_max": 14,
+      "date_label": "12月6日（日）",
+      "weather_text": "くもり 所により 雨",
+      "temp_min": null,
+      "temp_max": null,
       "pops": [
         {
-          "label": "6〜12時",
-          "pop": 60
-        },
-        {
-          "label": "12〜18時",
-          "pop": 60
-        },
-        {
           "label": "18〜24時",
-          "pop": 50
+          "pop": 40
         }
       ],
-      "umbrella": "傘が必要です",
+      "umbrella": "折りたたみ傘があると安心です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "セーターや厚手の上着がおすすめです。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "tomorrow": {
-      "date_label": "12月10日（木）",
-      "weather_text": "雨 時々 くもり",
-      "temp_min": 7,
-      "temp_max": 10,
-      "pop_max": 60,
+      "date_label": "12月7日（月）",
+      "weather_text": "雨 昼前 から 時々 くもり",
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": 70,
       "umbrella": "傘が必要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "12月12日（土）",
-        "weather_text": "晴れ 時々 くもり",
+        "weather_text": "くもり",
         "temp_min": 7,
-        "temp_max": 14,
-        "pop_max": 20
+        "temp_max": 13,
+        "pop_max": 40
       },
       {
         "date_label": "12月13日（日）",
@@ -107,6 +157,6 @@
         "pop_max": 30
       }
     ],
-    "weekend_advice": "土曜は最高14℃の予報です。日曜の朝は6℃まで冷え込むので、暖かい服装で。"
+    "weekend_advice": "土曜は最高13℃の予報です。日曜の朝は6℃まで冷え込むので、暖かい服装で。"
   }
 }
