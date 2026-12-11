@@ -24,11 +24,23 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-11 20:25",
+    "fetched_at_jst": "2026-12-12 03:56",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
+      {
+        "title": "「安保関連三文書策定」に向けた今後の対応についての会見-令和8年12月11日",
+        "summary": "令和８年１２月１１日、高市総理は、｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328332.html",
+        "published_jst": "2026-12-11 22:00"
+      },
+      {
+        "title": "総合的な国力から安全保障を考える有識者会議-令和8年12月11日",
+        "summary": "令和８年１２月１１日、高市総理は、総理大臣官邸で第６回総合的な国力から安全保障を考える有識者会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328323.html",
+        "published_jst": "2026-12-11 18:00"
+      },
       {
         "title": "ロシアにおける邦人拘束事案についての会見-令和8年12月10日",
         "summary": "令和８年１２月１０日、高市総理は、総理大臣官邸でロシアにおける邦人拘束事案についての会見を行いました。",
@@ -46,18 +58,6 @@
         "summary": "令和８年１２月１０日、高市総理は、総理大臣官邸で自由民主党・安全保障調査会長等と面会しました。",
         "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328273.html",
         "published_jst": "2026-12-10 17:00"
-      },
-      {
-        "title": "日本維新の会・介護報酬に関する提言申入れ-令和8年12月10日",
-        "summary": "令和８年１２月１０日、高市総理は、総理大臣官邸で日本維新の会・介護報酬に関する提言申入れを受けました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328260.html",
-        "published_jst": "2026-12-10 10:15"
-      },
-      {
-        "title": "自分ゴト化しよう!心のバリアフリー",
-        "summary": "駅や商業施設など、街の様々な場所で見かけるバリアフリー施設。誰もが安心して暮らせる社会に向けて整備が進められる一方、その利用には課題もあります。",
-        "url": "https://www.gov-online.go.jp/article/202612/tv-6701.html",
-        "published_jst": "2026-12-10 10:00"
       }
     ]
   },
@@ -110,18 +110,30 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-11 20:25",
+    "fetched_at_jst": "2026-12-12 03:56",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
     "report_datetime": "2026-12-11 17:00",
     "overview": "大陸の高気圧が本州付近に張り出しています。一方、伊豆諸島付近は気圧の谷となっています。 東京地方は、曇りとなっています。 １１日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りとなるでしょう。 １２日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで夜遅くは晴れるでしょう。",
     "today": {
-      "date_label": "12月11日（金）",
+      "date_label": "12月12日（土）",
       "weather_text": "くもり",
-      "temp_min": null,
-      "temp_max": null,
+      "temp_min": 9,
+      "temp_max": 14,
       "pops": [
+        {
+          "label": "0〜6時",
+          "pop": 20
+        },
+        {
+          "label": "6〜12時",
+          "pop": 20
+        },
+        {
+          "label": "12〜18時",
+          "pop": 20
+        },
         {
           "label": "18〜24時",
           "pop": 10
@@ -129,17 +141,17 @@
       ],
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "セーターや厚手の上着がおすすめです。"
     },
     "tomorrow": {
-      "date_label": "12月12日（土）",
+      "date_label": "12月13日（日）",
       "weather_text": "くもり",
-      "temp_min": null,
-      "temp_max": null,
-      "pop_max": 20,
-      "umbrella": "傘はほぼ不要です",
-      "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "temp_min": 7,
+      "temp_max": 13,
+      "pop_max": 40,
+      "umbrella": "折りたたみ傘があると安心です",
+      "laundry": "午前中の早めの時間に干すのがおすすめです",
+      "clothing": "セーターや厚手の上着がおすすめです。"
     },
     "weekend": [
       {
