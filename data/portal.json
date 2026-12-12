@@ -24,7 +24,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-12 03:56",
+    "fetched_at_jst": "2026-12-12 11:08",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -110,26 +110,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-12 03:56",
+    "fetched_at_jst": "2026-12-12 11:08",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-11 17:00",
-    "overview": "大陸の高気圧が本州付近に張り出しています。一方、伊豆諸島付近は気圧の谷となっています。 東京地方は、曇りとなっています。 １１日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りとなるでしょう。 １２日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで夜遅くは晴れるでしょう。",
+    "report_datetime": "2026-12-12 11:00",
+    "overview": "大陸の高気圧が本州付近に張り出しています。一方、伊豆諸島付近は気圧の谷となっています。 東京地方は、曇りや晴れとなっています。 １２日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇り時々晴れとなるでしょう。 １３日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで夜遅くは雨となるでしょう。",
     "today": {
       "date_label": "12月12日（土）",
-      "weather_text": "くもり",
-      "temp_min": 9,
-      "temp_max": 14,
+      "weather_text": "くもり 時々 晴れ",
+      "temp_min": 15,
+      "temp_max": 15,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 20
-        },
-        {
-          "label": "6〜12時",
-          "pop": 20
-        },
         {
           "label": "12〜18時",
           "pop": 20
@@ -145,28 +137,21 @@
     },
     "tomorrow": {
       "date_label": "12月13日（日）",
-      "weather_text": "くもり",
-      "temp_min": 7,
-      "temp_max": 13,
-      "pop_max": 40,
-      "umbrella": "折りたたみ傘があると安心です",
-      "laundry": "午前中の早めの時間に干すのがおすすめです",
-      "clothing": "セーターや厚手の上着がおすすめです。"
+      "weather_text": "くもり 夜遅く 雨",
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": 60,
+      "umbrella": "傘が必要です",
+      "laundry": "外干しはおすすめしません。部屋干しが安心です",
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
-        "date_label": "12月12日（土）",
-        "weather_text": "くもり",
+        "date_label": "12月13日（日）",
+        "weather_text": "くもり 夜遅く 雨",
         "temp_min": null,
         "temp_max": null,
         "pop_max": null
-      },
-      {
-        "date_label": "12月13日（日）",
-        "weather_text": "くもり",
-        "temp_min": 7,
-        "temp_max": 13,
-        "pop_max": 40
       }
     ],
     "weekend_advice": "土曜は最高14℃の予報です。日曜の朝は6℃まで冷え込むので、暖かい服装で。"
