@@ -24,11 +24,17 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-13 02:37",
+    "fetched_at_jst": "2026-12-13 09:52",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
+      {
+        "title": "政府主催 拉致問題に関するシンポジウム-令和8年12月12日",
+        "summary": "",
+        "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328338.html",
+        "published_jst": "2026-12-12 14:30"
+      },
       {
         "title": "「安保関連三文書策定」に向けた今後の対応についての会見-令和8年12月11日",
         "summary": "令和８年１２月１１日、高市総理は、｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました。",
@@ -52,12 +58,6 @@
         "summary": "令和８年１２月１０日、高市総理は、総理大臣官邸で日本維新の会・安全保障調査会による提言を受け取りました。",
         "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328275.html",
         "published_jst": "2026-12-10 17:15"
-      },
-      {
-        "title": "自由民主党・安全保障調査会長等との面会-令和8年12月10日",
-        "summary": "令和８年１２月１０日、高市総理は、総理大臣官邸で自由民主党・安全保障調査会長等と面会しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328273.html",
-        "published_jst": "2026-12-10 17:00"
       }
     ]
   },
@@ -110,22 +110,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-13 02:37",
+    "fetched_at_jst": "2026-12-13 09:52",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-12 17:00",
-    "overview": "大陸の高気圧が本州付近に張り出していますが、関東甲信地方は湿った空気の影響を受けています。 東京地方は、曇りや晴れとなっています。 １２日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで夜遅くは晴れるでしょう。 １３日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで夜遅くは雨となるでしょう。",
+    "report_datetime": "2026-12-13 05:00",
+    "overview": "本州付近は大陸の高気圧に緩やかに覆われています。一方、東海道沖から伊豆諸島付近は気圧の谷となっています。 東京地方は、晴れや曇りとなっています。 １３日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇り夜遅く雨となるでしょう。 １４日は、低気圧が本州の南岸を東北東へ進み、気圧の谷や湿った空気の影響を受ける見込みです。このため、雨昼過ぎから曇りとなるでしょう。伊豆諸島では、雨で雷を伴い非常に激しく降る所がある見込みです。",
     "today": {
       "date_label": "12月13日（日）",
       "weather_text": "くもり 夜遅く 雨",
-      "temp_min": 7,
+      "temp_min": 12,
       "temp_max": 12,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 0
-        },
         {
           "label": "6〜12時",
           "pop": 10
@@ -145,10 +141,10 @@
     },
     "tomorrow": {
       "date_label": "12月14日（月）",
-      "weather_text": "くもり 時々 雨",
+      "weather_text": "雨 昼過ぎ から くもり",
       "temp_min": 6,
       "temp_max": 8,
-      "pop_max": 90,
+      "pop_max": 80,
       "umbrella": "傘が必要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
       "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
