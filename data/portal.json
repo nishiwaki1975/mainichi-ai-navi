@@ -24,11 +24,29 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-14 18:52",
+    "fetched_at_jst": "2026-12-15 03:19",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
+      {
+        "title": "もうかるはずが、ダマされる!SNS型投資詐欺",
+        "summary": "SNSで見かけることがある「必ずもうかる！」という投資広告。「SNS型投資詐欺」は、SNSを通じて投資話を持ちかけ、お金をだまし取る詐欺です。",
+        "url": "https://www.gov-online.go.jp/article/202612/radio-3871.html",
+        "published_jst": "2026-12-14 11:00"
+      },
+      {
+        "title": "「目を向けてみよう」拉致問題 30秒編",
+        "summary": "",
+        "url": "https://www.gov-online.go.jp/useful/202612/video-328330.html",
+        "published_jst": "2026-12-14 00:00"
+      },
+      {
+        "title": "「目を向けてみよう」拉致問題 15秒編",
+        "summary": "",
+        "url": "https://www.gov-online.go.jp/useful/202612/video-328325.html",
+        "published_jst": "2026-12-14 00:00"
+      },
       {
         "title": "G20マイアミ・サミット出席等についての会見-令和8年12月13日",
         "summary": "令和８年１２月１３日、高市総理は、総理大臣公邸でＧ２０マイアミ・サミット出席等についての会見を行いました。",
@@ -40,24 +58,6 @@
         "summary": "",
         "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328338.html",
         "published_jst": "2026-12-12 14:30"
-      },
-      {
-        "title": "「安保関連三文書策定」に向けた今後の対応についての会見-令和8年12月11日",
-        "summary": "令和８年１２月１１日、高市総理は、｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328332.html",
-        "published_jst": "2026-12-11 22:00"
-      },
-      {
-        "title": "総合的な国力から安全保障を考える有識者会議-令和8年12月11日",
-        "summary": "令和８年１２月１１日、高市総理は、総理大臣官邸で第６回総合的な国力から安全保障を考える有識者会議を開催しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328323.html",
-        "published_jst": "2026-12-11 18:00"
-      },
-      {
-        "title": "ロシアにおける邦人拘束事案についての会見-令和8年12月10日",
-        "summary": "令和８年１２月１０日、高市総理は、総理大臣官邸でロシアにおける邦人拘束事案についての会見を行いました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328293.html",
-        "published_jst": "2026-12-10 18:00"
       }
     ]
   },
@@ -100,36 +100,48 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-14 18:52",
+    "fetched_at_jst": "2026-12-15 03:19",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
     "report_datetime": "2026-12-14 17:00",
     "overview": "前線を伴った低気圧が日本の東にあって、東北東へ進んでいます。 東京地方は、雨や曇りとなっています。 １４日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、雨時々曇りとなるでしょう。 １５日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇り昼前から夕方晴れで、未明まで雨の降る所があるでしょう。",
     "today": {
-      "date_label": "12月14日（月）",
-      "weather_text": "雨 夜のはじめ頃 くもり",
-      "temp_min": null,
-      "temp_max": null,
-      "pops": [
-        {
-          "label": "18〜24時",
-          "pop": 50
-        }
-      ],
-      "umbrella": "傘が必要です",
-      "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
-    },
-    "tomorrow": {
       "date_label": "12月15日（火）",
       "weather_text": "くもり 昼前 から 夕方 晴れ 所により 未明 雨",
-      "temp_min": null,
-      "temp_max": null,
-      "pop_max": 30,
+      "temp_min": 6,
+      "temp_max": 10,
+      "pops": [
+        {
+          "label": "0〜6時",
+          "pop": 30
+        },
+        {
+          "label": "6〜12時",
+          "pop": 20
+        },
+        {
+          "label": "12〜18時",
+          "pop": 10
+        },
+        {
+          "label": "18〜24時",
+          "pop": 10
+        }
+      ],
       "umbrella": "折りたたみ傘があると安心です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
+    },
+    "tomorrow": {
+      "date_label": "12月16日（水）",
+      "weather_text": "くもり 時々 晴れ",
+      "temp_min": 5,
+      "temp_max": 13,
+      "pop_max": 10,
+      "umbrella": "傘はほぼ不要です",
+      "laundry": "洗濯物がよく乾きそうです",
+      "clothing": "セーターや厚手の上着がおすすめです。"
     },
     "weekend": [
       {
