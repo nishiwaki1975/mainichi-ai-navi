@@ -24,22 +24,22 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-16 00:56",
+    "fetched_at_jst": "2026-12-16 07:30",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
+        "title": "産業標準化事業表彰式​-令和8年12月15日",
+        "summary": "",
+        "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328405.html",
+        "published_jst": "2026-12-15 16:30"
+      },
+      {
         "title": "もうかるはずが、ダマされる!SNS型投資詐欺",
         "summary": "SNSで見かけることがある「必ずもうかる！」という投資広告。「SNS型投資詐欺」は、SNSを通じて投資話を持ちかけ、お金をだまし取る詐欺です。",
         "url": "https://www.gov-online.go.jp/article/202612/radio-3871.html",
         "published_jst": "2026-12-14 11:00"
-      },
-      {
-        "title": "「目を向けてみよう」拉致問題 30秒編",
-        "summary": "",
-        "url": "https://www.gov-online.go.jp/useful/202612/video-328330.html",
-        "published_jst": "2026-12-14 00:00"
       },
       {
         "title": "「目を向けてみよう」拉致問題 15秒編",
@@ -48,16 +48,16 @@
         "published_jst": "2026-12-14 00:00"
       },
       {
+        "title": "「目を向けてみよう」拉致問題 30秒編",
+        "summary": "",
+        "url": "https://www.gov-online.go.jp/useful/202612/video-328330.html",
+        "published_jst": "2026-12-14 00:00"
+      },
+      {
         "title": "G20マイアミ・サミット出席等についての会見-令和8年12月13日",
         "summary": "令和８年１２月１３日、高市総理は、総理大臣公邸でＧ２０マイアミ・サミット出席等についての会見を行いました。",
         "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328342.html",
         "published_jst": "2026-12-13 17:20"
-      },
-      {
-        "title": "政府主催 拉致問題に関するシンポジウム-令和8年12月12日",
-        "summary": "",
-        "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328338.html",
-        "published_jst": "2026-12-12 14:30"
       }
     ]
   },
@@ -100,22 +100,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-16 00:56",
+    "fetched_at_jst": "2026-12-16 07:30",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-15 17:00",
-    "overview": "大陸の高気圧が本州付近に張り出していますが、関東甲信地方は湿った空気の影響を受けています。 東京地方は、曇りとなっています。 １５日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りとなるでしょう。 １６日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りとなるでしょう。",
+    "report_datetime": "2026-12-16 05:00",
+    "overview": "大陸の高気圧が本州付近に張り出していますが、関東甲信地方は湿った空気の影響を受けています。 東京地方は、曇りとなっています。 １６日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで昼前まで雨の降る所があるでしょう。 １７日は、日本海の低気圧や本州の南岸を東北東進する前線の影響を受ける見込みです。このため、曇りで朝から昼過ぎは雨となるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
     "today": {
       "date_label": "12月16日（水）",
-      "weather_text": "くもり",
-      "temp_min": 5,
+      "weather_text": "くもり 所により 昼前 まで 雨",
+      "temp_min": 10,
       "temp_max": 10,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 20
-        },
         {
           "label": "6〜12時",
           "pop": 20
@@ -129,16 +125,16 @@
           "pop": 10
         }
       ],
-      "umbrella": "傘はほぼ不要です",
-      "laundry": "洗濯物がよく乾きそうです",
+      "umbrella": "折りたたみ傘があると安心です",
+      "laundry": "外干しはおすすめしません。部屋干しが安心です",
       "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
     },
     "tomorrow": {
       "date_label": "12月17日（木）",
-      "weather_text": "くもり 時々 雨",
+      "weather_text": "くもり 朝 から 昼過ぎ 雨",
       "temp_min": 5,
       "temp_max": 10,
-      "pop_max": 70,
+      "pop_max": 80,
       "umbrella": "傘が必要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
       "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
