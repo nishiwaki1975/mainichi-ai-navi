@@ -40,7 +40,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-16 18:42",
+    "fetched_at_jst": "2026-12-16 22:53",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -146,7 +146,7 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-16 18:42",
+    "fetched_at_jst": "2026-12-16 22:53",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
