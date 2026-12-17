@@ -40,7 +40,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-17 04:16",
+    "fetched_at_jst": "2026-12-17 11:04",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -78,7 +78,7 @@
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-16 18:42",
+    "fetched_at_jst": "2026-12-17 11:04",
     "items": [
       {
         "title": "山しごと体感フェスティバル",
@@ -141,34 +141,26 @@
         "end_date": "2026-12-25"
       }
     ],
-    "note": "出典ページの公開を2026年12月16日に確認（6/6件到達）",
+    "note": "出典ページの公開を2026年12月17日に確認（6/6件到達）",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-17 04:16",
+    "fetched_at_jst": "2026-12-17 11:04",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-16 17:00",
-    "overview": "関東甲信地方は、高気圧に緩やかに覆われていますが、気圧の谷や湿った空気の影響を受けています。 東京地方は、曇りとなっています。 １６日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りとなるでしょう。 １７日は、日本海の低気圧や本州の南岸を東北東進する前線の影響を受ける見込みです。このため、曇りで朝から昼過ぎは雨となるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。",
+    "report_datetime": "2026-12-17 11:00",
+    "overview": "関東甲信地方は、日本海の低気圧や本州の南岸の前線の影響を受けています。 東京地方は、雨となっています。 １７日は、日本海の低気圧や本州の南岸を東北東へ進む前線の影響を受ける見込みです。このため、雨で夕方から曇り後晴れとなるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。 １８日は、はじめ西高東低の気圧配置で、午後は次第に高気圧に緩やかに覆われる見込みです。このため、晴れるでしょう。",
     "today": {
       "date_label": "12月17日（木）",
-      "weather_text": "くもり 朝 から 昼過ぎ 雨",
-      "temp_min": 5,
+      "weather_text": "雨 夕方 から くもり 後 晴れ",
+      "temp_min": 8,
       "temp_max": 8,
       "pops": [
         {
-          "label": "0〜6時",
-          "pop": 30
-        },
-        {
-          "label": "6〜12時",
-          "pop": 80
-        },
-        {
           "label": "12〜18時",
-          "pop": 50
+          "pop": 60
         },
         {
           "label": "18〜24時",
@@ -182,29 +174,29 @@
     "tomorrow": {
       "date_label": "12月18日（金）",
       "weather_text": "晴れ",
-      "temp_min": 6,
-      "temp_max": 17,
-      "pop_max": 10,
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": 0,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "12月19日（土）",
         "weather_text": "くもり",
-        "temp_min": 7,
-        "temp_max": 13,
-        "pop_max": 40
+        "temp_min": 8,
+        "temp_max": 15,
+        "pop_max": 30
       },
       {
         "date_label": "12月20日（日）",
         "weather_text": "",
-        "temp_min": 5,
-        "temp_max": 8,
+        "temp_min": 4,
+        "temp_max": 9,
         "pop_max": 60
       }
     ],
-    "weekend_advice": "土曜は最高13℃の予報です。日曜の朝は5℃まで冷え込むので、暖かい服装で。"
+    "weekend_advice": "土曜は最高15℃の予報です。日曜の朝は4℃まで冷え込むので、暖かい服装で。"
   }
 }
