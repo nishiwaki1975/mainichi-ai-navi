@@ -40,7 +40,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-18 10:15",
+    "fetched_at_jst": "2026-12-18 18:02",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -146,26 +146,18 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-18 10:15",
+    "fetched_at_jst": "2026-12-18 18:02",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-18 05:00",
-    "overview": "本州付近は西高東低の気圧配置となっています。 東京地方は、晴れや曇りとなっています。 １８日は、西高東低の気圧配置となりますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れで朝晩は曇りとなるでしょう。 １９日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで明け方まで晴れるでしょう。",
+    "report_datetime": "2026-12-18 17:00",
+    "overview": "本州付近は西高東低の気圧配置となっています。 東京地方は、晴れや曇りとなっています。 １８日は、西高東低の気圧配置となりますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れで夜は曇りとなるでしょう。 １９日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで昼前まで時々晴れとなるでしょう。",
     "today": {
       "date_label": "12月18日（金）",
-      "weather_text": "晴れ 朝晩 くもり 所により 昼前 まで 霧",
-      "temp_min": 16,
-      "temp_max": 16,
+      "weather_text": "晴れ 夜 くもり",
+      "temp_min": null,
+      "temp_max": null,
       "pops": [
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
-        {
-          "label": "12〜18時",
-          "pop": 0
-        },
         {
           "label": "18〜24時",
           "pop": 0
@@ -173,32 +165,32 @@
       ],
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "長袖シャツに、朝晩用に薄手の羽織りものがあると安心です。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "tomorrow": {
       "date_label": "12月19日（土）",
-      "weather_text": "くもり 明け方 まで 晴れ",
-      "temp_min": 8,
-      "temp_max": 15,
+      "weather_text": "くもり 昼前 まで 時々 晴れ",
+      "temp_min": null,
+      "temp_max": null,
       "pop_max": 10,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "セーターや厚手の上着がおすすめです。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "12月19日（土）",
-        "weather_text": "くもり 明け方 まで 晴れ",
-        "temp_min": 8,
-        "temp_max": 15,
-        "pop_max": 30
+        "weather_text": "くもり 昼前 まで 時々 晴れ",
+        "temp_min": null,
+        "temp_max": null,
+        "pop_max": null
       },
       {
         "date_label": "12月20日（日）",
-        "weather_text": "",
-        "temp_min": 4,
-        "temp_max": 9,
-        "pop_max": 60
+        "weather_text": "くもり 後 雨か雪",
+        "temp_min": 3,
+        "temp_max": 10,
+        "pop_max": 80
       }
     ],
     "weekend_advice": "土曜は最高15℃の予報です。日曜の朝は4℃まで冷え込むので、暖かい服装で。"
