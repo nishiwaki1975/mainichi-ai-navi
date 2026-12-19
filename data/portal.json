@@ -40,45 +40,45 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-19 00:35",
+    "fetched_at_jst": "2026-12-19 10:02",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
-        "title": "日本プロスポーツ大賞授与式典-令和8年12月17日",
-        "summary": "令和８年１２月１７日、高市は都内で開催された第５６回内閣総理大臣杯日本プロスポーツ大賞授与式典に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328494.html",
-        "published_jst": "2026-12-17 18:05"
+        "title": "安全保障関連「三文書」閣議決定等についての会見-令和8年12月18日",
+        "summary": "令和８年１２月１８日、高市総理は、安全保障関連「三文書」閣議決定等についての会見を行いました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328615.html",
+        "published_jst": "2026-12-18 18:00"
       },
       {
-        "title": "東京都知事との面会-令和8年12月17日",
-        "summary": "令和８年１２月1７日、高市総理は、総理大臣官邸で東京都の小池百合子（ゆりこ）知事と面会しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328489.html",
-        "published_jst": "2026-12-17 11:00"
+        "title": "国と地方と協議の場-令和8年12月18日",
+        "summary": "令和８年１２月１８日、高市総理は、総理大臣官邸で令和８年度第３回国と地方の協議の場に出席しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328598.html",
+        "published_jst": "2026-12-18 16:30"
       },
       {
-        "title": "物価高に負けない対策!取引適正化",
-        "summary": "2026年1月に施行された「取適法（とりてきほう）」。発注側と受注側が対等に話し合える環境を整える「適切な価格交渉の推進」や、手形払いの禁止などの支払いに関するルールが強化されています。",
-        "url": "https://www.gov-online.go.jp/article/202612/tv-6707.html",
-        "published_jst": "2026-12-17 10:00"
+        "title": "政府与党政策懇談会-令和8年12月18日",
+        "summary": "令和８年１２月１８日、高市総理は、総理大臣官邸で政府与党政策懇談会に出席しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328585.html",
+        "published_jst": "2026-12-18 14:15"
       },
       {
-        "title": "空き巣や強盗から命と財産を守る 「住まいの防犯対策」",
-        "summary": "一般住宅を狙った侵入犯罪が発生しています。また、空き巣や強盗の下見と思われる不審な訪問やマーキングが全国各地で確認されています。",
-        "url": "https://www.gov-online.go.jp/article/202310/entry-9977.html",
-        "published_jst": "2026-12-17 00:00"
+        "title": "国連加盟70周年記念式典-令和8年12月18日",
+        "summary": "令和８年１２月１８日、高市総理は、都内で開催された国連加盟７０周年記念式典に出席しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328575.html",
+        "published_jst": "2026-12-18 10:00"
       },
       {
-        "title": "防犯優良住宅認定制度 防犯性能の高い住宅を一定の基準で認定",
-        "summary": "防犯優良住宅認定制度とは、防犯性能が高い住宅を一定の基準で評価・認定する制度です。対象は、マンション、アパートなどの低層共同住宅、一戸建ての3つに分かれており、防犯カメラや建物本体はもちろん、周辺環境まで含めて総合的にチ",
-        "url": "https://www.gov-online.go.jp/article/202612/entry-11807.html",
-        "published_jst": "2026-12-17 00:00"
+        "title": "知らないと危険!モバイルバッテリーの機内持込みルール",
+        "summary": "旅行や出張などで、スマホなどの充電に欠かせないモバイルバッテリー。トラブルを避けるために知っておきたい機内持込みのルールについて紹介します。",
+        "url": "https://www.gov-online.go.jp/useful/202607/video-312878.html",
+        "published_jst": "2026-12-18 09:10"
       }
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-18 10:15",
+    "fetched_at_jst": "2026-12-19 10:02",
     "items": [
       {
         "title": "山しごと体感フェスティバル",
@@ -141,34 +141,30 @@
         "end_date": "2026-12-25"
       }
     ],
-    "note": "出典ページの公開を2026年12月18日に確認（6/6件到達）",
+    "note": "出典ページの公開を2026年12月19日に確認（6/6件到達）",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-19 00:35",
+    "fetched_at_jst": "2026-12-19 10:02",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-18 17:00",
-    "overview": "本州付近は西高東低の気圧配置となっています。 東京地方は、晴れや曇りとなっています。 １８日は、西高東低の気圧配置となりますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れで夜は曇りとなるでしょう。 １９日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで昼前まで時々晴れとなるでしょう。",
+    "report_datetime": "2026-12-19 05:00",
+    "overview": "本州付近は高気圧に緩やかに覆われていますが、関東甲信地方は気圧の谷や湿った空気の影響を受けています。 東京地方は、曇りとなっています。 １９日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りとなるでしょう。 ２０日は、日本の南の前線や低気圧の影響を受ける見込みです。このため、雨で夜は雪となるでしょう。",
     "today": {
       "date_label": "12月19日（土）",
-      "weather_text": "くもり 昼前 まで 時々 晴れ",
-      "temp_min": 8,
+      "weather_text": "くもり",
+      "temp_min": 14,
       "temp_max": 14,
       "pops": [
         {
-          "label": "0〜6時",
-          "pop": 0
-        },
-        {
           "label": "6〜12時",
-          "pop": 0
+          "pop": 10
         },
         {
           "label": "12〜18時",
-          "pop": 0
+          "pop": 10
         },
         {
           "label": "18〜24時",
@@ -181,7 +177,7 @@
     },
     "tomorrow": {
       "date_label": "12月20日（日）",
-      "weather_text": "くもり 後 雨か雪",
+      "weather_text": "雨 夜 雪",
       "temp_min": 3,
       "temp_max": 10,
       "pop_max": 80,
@@ -192,14 +188,14 @@
     "weekend": [
       {
         "date_label": "12月19日（土）",
-        "weather_text": "くもり 昼前 まで 時々 晴れ",
+        "weather_text": "くもり",
         "temp_min": null,
         "temp_max": null,
         "pop_max": null
       },
       {
         "date_label": "12月20日（日）",
-        "weather_text": "くもり 後 雨か雪",
+        "weather_text": "雨 夜 雪",
         "temp_min": 3,
         "temp_max": 10,
         "pop_max": 80
