@@ -40,7 +40,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-19 23:51",
+    "fetched_at_jst": "2026-12-20 09:31",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -78,7 +78,7 @@
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-19 10:02",
+    "fetched_at_jst": "2026-12-20 09:31",
     "items": [
       {
         "title": "山しごと体感フェスティバル",
@@ -141,49 +141,57 @@
         "end_date": "2026-12-25"
       }
     ],
-    "note": "出典ページの公開を2026年12月19日に確認（6/6件到達）",
+    "note": "出典ページの公開を2026年12月20日に確認（6/6件到達）",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-19 23:51",
+    "fetched_at_jst": "2026-12-20 09:31",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-19 17:00",
-    "overview": "本州付近は高気圧に緩やかに覆われていますが、関東甲信地方は気圧の谷や湿った空気の影響を受けています。 東京地方は、曇りや晴れとなっています。 １９日は、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りとなるでしょう。 ２０日は、日本の南の前線や低気圧の影響を受ける見込みです。このため、雨で夜は雪となるでしょう。",
+    "report_datetime": "2026-12-20 08:00",
+    "overview": "前線が南西諸島付近から日本の南にのび、前線上の低気圧が日本の南と南西諸島付近にあって、ともに東北東に進んでいます。 東京地方は、曇りとなっています。 ２０日は、日本の南の前線や低気圧の影響を受ける見込みです。このため、雨や雪となるでしょう。 ２１日は、低気圧が日本の東に進み、次第に高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、雪や雨で昼前から曇りとなり、のち晴れるでしょう。",
     "today": {
-      "date_label": "12月19日（土）",
-      "weather_text": "くもり",
-      "temp_min": null,
-      "temp_max": null,
+      "date_label": "12月20日（日）",
+      "weather_text": "雨か雪",
+      "temp_min": 6,
+      "temp_max": 10,
       "pops": [
         {
+          "label": "6〜12時",
+          "pop": 80
+        },
+        {
+          "label": "12〜18時",
+          "pop": 90
+        },
+        {
           "label": "18〜24時",
-          "pop": 10
+          "pop": 90
         }
       ],
-      "umbrella": "傘はほぼ不要です",
-      "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
-    },
-    "tomorrow": {
-      "date_label": "12月20日（日）",
-      "weather_text": "雨 夜 雪",
-      "temp_min": null,
-      "temp_max": null,
-      "pop_max": 90,
       "umbrella": "傘が必要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
+    },
+    "tomorrow": {
+      "date_label": "12月21日（月）",
+      "weather_text": "雪か雨 昼前 から くもり 後 晴れ",
+      "temp_min": 2,
+      "temp_max": 8,
+      "pop_max": 60,
+      "umbrella": "傘が必要です",
+      "laundry": "外干しはおすすめしません。部屋干しが安心です",
+      "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
     },
     "weekend": [
       {
-        "date_label": "12月20日（日）",
-        "weather_text": "雨 夜 雪",
-        "temp_min": null,
-        "temp_max": null,
-        "pop_max": null
+        "date_label": "12月26日（土）",
+        "weather_text": "くもり 時々 晴れ",
+        "temp_min": 4,
+        "temp_max": 13,
+        "pop_max": 30
       }
     ],
     "weekend_advice": "土曜は最高15℃の予報です。日曜の朝は4℃まで冷え込むので、暖かい服装で。"
