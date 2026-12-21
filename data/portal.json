@@ -40,40 +40,40 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-21 18:58",
+    "fetched_at_jst": "2026-12-22 03:36",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
-        "title": "安全保障関連「三文書」閣議決定等についての会見-令和8年12月18日",
-        "summary": "令和８年１２月１８日、高市総理は、安全保障関連「三文書」閣議決定等についての会見を行いました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328615.html",
-        "published_jst": "2026-12-18 18:00"
+        "title": "政労使の意見交換-令和8年12月21日",
+        "summary": "令和８年１２月２１日、高市総理は、総理大臣官邸で政労使の意見交換に出席しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328646.html",
+        "published_jst": "2026-12-21 16:15"
       },
       {
-        "title": "国と地方と協議の場-令和8年12月18日",
-        "summary": "令和８年１２月１８日、高市総理は、総理大臣官邸で令和８年度第３回国と地方の協議の場に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328598.html",
-        "published_jst": "2026-12-18 16:30"
+        "title": "GX実行会議-令和8年12月21日",
+        "summary": "令和８年１２月２１日、高市総理は、総理大臣官邸で第１９回ＧＸ（グリーン・トランスフォーメーション）実行会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328640.html",
+        "published_jst": "2026-12-21 15:30"
       },
       {
-        "title": "政府与党政策懇談会-令和8年12月18日",
-        "summary": "令和８年１２月１８日、高市総理は、総理大臣官邸で政府与党政策懇談会に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328585.html",
-        "published_jst": "2026-12-18 14:15"
+        "title": "もしものときの新常識!あなたの命を守るマイナ救急",
+        "summary": "マイナ救急は、救急隊員がマイナ保険証を使って、本人の受診歴や手術歴、処方された薬などを確認し、搬送先の病院の決定や救急車の中での適切な処置などに役立てます。",
+        "url": "https://www.gov-online.go.jp/article/202612/radio-3873.html",
+        "published_jst": "2026-12-21 11:00"
       },
       {
-        "title": "国連加盟70周年記念式典-令和8年12月18日",
-        "summary": "令和８年１２月１８日、高市総理は、都内で開催された国連加盟７０周年記念式典に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328575.html",
-        "published_jst": "2026-12-18 10:00"
+        "title": "自由民主党・日本成長戦略本部による提言手交-令和8年12月21日",
+        "summary": "令和８年１２月２１日、高市総理は、総理大臣官邸で自由民主党・日本成長戦略本部による提言を受け取りました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328628.html",
+        "published_jst": "2026-12-21 11:00"
       },
       {
-        "title": "知らないと危険!モバイルバッテリーの機内持込みルール",
-        "summary": "旅行や出張などで、スマホなどの充電に欠かせないモバイルバッテリー。トラブルを避けるために知っておきたい機内持込みのルールについて紹介します。",
-        "url": "https://www.gov-online.go.jp/useful/202607/video-312878.html",
-        "published_jst": "2026-12-18 09:10"
+        "title": "新年一般参賀にお越しになる皆さまへ",
+        "summary": "新年一般参賀は、毎年1月2日、皇居において、天皇皇后両陛下が国民から祝賀をお受けになる行事で す。",
+        "url": "https://www.gov-online.go.jp/article/202312/entry-5468.html",
+        "published_jst": "2026-12-21 09:30"
       }
     ]
   },
@@ -136,36 +136,48 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-21 18:58",
+    "fetched_at_jst": "2026-12-22 03:36",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
     "report_datetime": "2026-12-21 17:00",
     "overview": "関東甲信地方は、日本海に中心を持つ高気圧に覆われていますが、伊豆諸島付近は気圧の谷となっています。 東京地方は、おおむね曇りとなっています。 ２１日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで夜は晴れるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 ２２日は、高気圧に緩やかに覆われるため、晴れるでしょう。",
     "today": {
-      "date_label": "12月21日（月）",
-      "weather_text": "くもり 夜 晴れ",
-      "temp_min": null,
-      "temp_max": null,
+      "date_label": "12月22日（火）",
+      "weather_text": "晴れ",
+      "temp_min": 1,
+      "temp_max": 11,
       "pops": [
         {
+          "label": "0〜6時",
+          "pop": 0
+        },
+        {
+          "label": "6〜12時",
+          "pop": 0
+        },
+        {
+          "label": "12〜18時",
+          "pop": 0
+        },
+        {
           "label": "18〜24時",
-          "pop": 10
+          "pop": 0
         }
       ],
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "セーターや厚手の上着がおすすめです。"
     },
     "tomorrow": {
-      "date_label": "12月22日（火）",
-      "weather_text": "晴れ",
-      "temp_min": null,
-      "temp_max": null,
-      "pop_max": 0,
+      "date_label": "12月23日（水）",
+      "weather_text": "晴れ 後 くもり",
+      "temp_min": 2,
+      "temp_max": 13,
+      "pop_max": 10,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
+      "clothing": "セーターや厚手の上着がおすすめです。"
     },
     "weekend": [
       {
