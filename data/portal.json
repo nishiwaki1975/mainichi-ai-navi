@@ -40,7 +40,7 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-22 03:36",
+    "fetched_at_jst": "2026-12-22 12:03",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
@@ -78,7 +78,7 @@
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-21 09:56",
+    "fetched_at_jst": "2026-12-22 12:03",
     "items": [
       {
         "title": "お台場レインボー花火2026",
@@ -131,31 +131,23 @@
         "end_date": "2026-12-25"
       }
     ],
-    "note": "出典ページの公開を2026年12月21日に確認（5/5件到達）",
+    "note": "出典ページの公開を2026年12月22日に確認（5/5件到達）",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-22 03:36",
+    "fetched_at_jst": "2026-12-22 12:03",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-21 17:00",
-    "overview": "関東甲信地方は、日本海に中心を持つ高気圧に覆われていますが、伊豆諸島付近は気圧の谷となっています。 東京地方は、おおむね曇りとなっています。 ２１日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで夜は晴れるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 ２２日は、高気圧に緩やかに覆われるため、晴れるでしょう。",
+    "report_datetime": "2026-12-22 11:00",
+    "overview": "関東甲信地方は、高気圧に緩やかに覆われていますが、伊豆諸島付近は気圧の谷となっています。 東京地方は、晴れています。 ２２日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れるでしょう。伊豆諸島では、雨や雷雨となる所がある見込みです。 ２３日は、引き続き高気圧に緩やかに覆われますが、湿った空気の影響を受ける見込みです。このため、晴れで昼前から時々曇りとなるでしょう。",
     "today": {
       "date_label": "12月22日（火）",
       "weather_text": "晴れ",
-      "temp_min": 1,
+      "temp_min": 11,
       "temp_max": 11,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 0
-        },
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
         {
           "label": "12〜18時",
           "pop": 0
@@ -171,30 +163,30 @@
     },
     "tomorrow": {
       "date_label": "12月23日（水）",
-      "weather_text": "晴れ 後 くもり",
-      "temp_min": 2,
-      "temp_max": 13,
+      "weather_text": "晴れ 昼前 から 時々 くもり",
+      "temp_min": null,
+      "temp_max": null,
       "pop_max": 10,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "セーターや厚手の上着がおすすめです。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "12月26日（土）",
         "weather_text": "くもり",
-        "temp_min": 4,
-        "temp_max": 13,
+        "temp_min": 3,
+        "temp_max": 10,
         "pop_max": 40
       },
       {
         "date_label": "12月27日（日）",
         "weather_text": "晴れ 時々 くもり",
-        "temp_min": 2,
+        "temp_min": 1,
         "temp_max": 9,
         "pop_max": 20
       }
     ],
-    "weekend_advice": "土曜は最高13℃の予報です。日曜の朝は2℃まで冷え込むので、暖かい服装で。"
+    "weekend_advice": "土曜は最高10℃の予報です。日曜の朝は1℃まで冷え込むので、暖かい服装で。"
   }
 }
