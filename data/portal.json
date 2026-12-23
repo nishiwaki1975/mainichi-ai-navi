@@ -40,45 +40,45 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-23 01:28",
+    "fetched_at_jst": "2026-12-23 10:58",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
-        "title": "政労使の意見交換-令和8年12月21日",
-        "summary": "令和８年１２月２１日、高市総理は、総理大臣官邸で政労使の意見交換に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328646.html",
-        "published_jst": "2026-12-21 16:15"
+        "title": "上皇陛下のお誕生日に際してのご近況(令和8年)",
+        "summary": "上皇陛下は12月23日、93歳のお誕生日をお迎えになりました。お誕生日に際して、上皇陛下のご近況を紹介します。",
+        "url": "https://www.gov-online.go.jp/imperial_family_channel/202612/video-328689.html",
+        "published_jst": "2026-12-23 00:00"
       },
       {
-        "title": "GX実行会議-令和8年12月21日",
-        "summary": "令和８年１２月２１日、高市総理は、総理大臣官邸で第１９回ＧＸ（グリーン・トランスフォーメーション）実行会議を開催しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328640.html",
-        "published_jst": "2026-12-21 15:30"
+        "title": "自由民主党・責任ある積極財政を推進する議員連盟による申入れ-令和8年12月22日",
+        "summary": "令和８年１２月２２日、高市総理は、総理大臣官邸で自由民主党・責任ある積極財政を推進する議員連盟による申入れを受けました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328716.html",
+        "published_jst": "2026-12-22 18:05"
       },
       {
-        "title": "もしものときの新常識!あなたの命を守るマイナ救急",
-        "summary": "マイナ救急は、救急隊員がマイナ保険証を使って、本人の受診歴や手術歴、処方された薬などを確認し、搬送先の病院の決定や救急車の中での適切な処置などに役立てます。",
-        "url": "https://www.gov-online.go.jp/article/202612/radio-3873.html",
-        "published_jst": "2026-12-21 11:00"
+        "title": "地域未来戦略に関する関係副大臣等会議・地域未来戦略に関する総理報告-令和8年12月22日",
+        "summary": "令和８年１２月２２日、高市総理は、総理大臣官邸で第１０回地域未来戦略に関する関係副大臣等会議・地域未来戦略に関する総理報告に出席しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328721.html",
+        "published_jst": "2026-12-22 16:20"
       },
       {
-        "title": "自由民主党・日本成長戦略本部による提言手交-令和8年12月21日",
-        "summary": "令和８年１２月２１日、高市総理は、総理大臣官邸で自由民主党・日本成長戦略本部による提言を受け取りました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328628.html",
-        "published_jst": "2026-12-21 11:00"
+        "title": "日・パラオ首脳会談-令和8年12月22日",
+        "summary": "令和８年１２月２２日、高市総理は、総理大臣官邸でパラオ共和国のスランゲル・Ｓ・ウィップス・ジュニア大統領と首脳会談を行いました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328707.html",
+        "published_jst": "2026-12-22 15:30"
       },
       {
-        "title": "新年一般参賀にお越しになる皆さまへ",
-        "summary": "新年一般参賀は、毎年1月2日、皇居において、天皇皇后両陛下が国民から祝賀をお受けになる行事で す。",
-        "url": "https://www.gov-online.go.jp/article/202312/entry-5468.html",
-        "published_jst": "2026-12-21 09:30"
+        "title": "経協インフラ戦略会議​-令和8年12月22日",
+        "summary": "",
+        "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328699.html",
+        "published_jst": "2026-12-22 14:00"
       }
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-22 12:03",
+    "fetched_at_jst": "2026-12-23 10:58",
     "items": [
       {
         "title": "お台場レインボー花火2026",
@@ -131,31 +131,23 @@
         "end_date": "2026-12-25"
       }
     ],
-    "note": "出典ページの公開を2026年12月22日に確認（5/5件到達）",
+    "note": "出典ページの公開を2026年12月23日に確認（5/5件到達）",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-23 01:28",
+    "fetched_at_jst": "2026-12-23 10:58",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-22 17:00",
-    "overview": "関東甲信地方は、高気圧に緩やかに覆われていますが、伊豆諸島付近は気圧の谷となっています。 東京地方は、晴れています。 ２２日は、高気圧に緩やかに覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れで夜遅くは曇りとなるでしょう。伊豆諸島では、雨や雷雨となる所がある見込みです。 ２３日は、引き続き高気圧に緩やかに覆われますが、次第に湿った空気や東海道沖の低気圧の影響を受ける見込みです。このため、晴れで昼前から時々曇りとなり、夜遅くは雨の降る所があるでしょう。",
+    "report_datetime": "2026-12-23 11:00",
+    "overview": "関東甲信地方は、高気圧に緩やかに覆われていますが、本州の南海上は気圧の谷となっています。 東京地方は、曇りとなっています。 ２３日は、湿った空気や東海道沖に発生する低気圧の影響を受ける見込みです。このため、曇りで夜遅くは雨の降る所があるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。 ２４日は、低気圧が伊豆諸島付近から日本の東に進み、次第に高気圧に覆われる見込みです。このため、曇り後晴れで明け方まで雨となるでしょう。伊豆諸島では、雨で雷を伴う所がある見込みです。",
     "today": {
       "date_label": "12月23日（水）",
-      "weather_text": "晴れ 昼前 から 時々 くもり 所により 夜遅く 雨",
-      "temp_min": 3,
-      "temp_max": 13,
+      "weather_text": "くもり 所により 夜遅く 雨",
+      "temp_min": 12,
+      "temp_max": 12,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 0
-        },
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
         {
           "label": "12〜18時",
           "pop": 0
@@ -171,13 +163,13 @@
     },
     "tomorrow": {
       "date_label": "12月24日（木）",
-      "weather_text": "くもり 一時 雨",
-      "temp_min": 5,
-      "temp_max": 13,
+      "weather_text": "くもり 後 晴れ 明け方 まで 雨",
+      "temp_min": null,
+      "temp_max": null,
       "pop_max": 50,
       "umbrella": "傘が必要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "セーターや厚手の上着がおすすめです。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
@@ -191,7 +183,7 @@
         "date_label": "12月27日（日）",
         "weather_text": "晴れ 時々 くもり",
         "temp_min": 1,
-        "temp_max": 9,
+        "temp_max": 8,
         "pop_max": 20
       }
     ],
