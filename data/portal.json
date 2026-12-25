@@ -40,45 +40,45 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-25 01:07",
+    "fetched_at_jst": "2026-12-25 11:12",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
-        "title": "年収の壁 働き控えの原因の一つに",
-        "summary": "パートやアルバイトなどで働いてその収入が一定額を超えた場合、保険料の負担が発生してしまい、結果として手取り収入が減少する場合があります。",
-        "url": "https://www.gov-online.go.jp/article/202612/entry-11791.html",
-        "published_jst": "2026-12-24 00:00"
+        "title": "経団連審議員会 高市総理ビデオメッセージ-令和8年12月24日",
+        "summary": "令和８年１２月２４日、高市総理は、経団連審議員会に、ビデオメッセージを発出しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328784.html",
+        "published_jst": "2026-12-24 18:00"
       },
       {
-        "title": "パート・アルバイトの皆さまへ 社会保険の加入対象が拡大。より手厚い保障が受けられます。",
-        "summary": "パートタイムやアルバイトとして働いている皆さん、令和6年（2024年）10月から、従業員数51人以上の企業で働くかたも社会保険の加入対象に拡大されます。",
-        "url": "https://www.gov-online.go.jp/article/202408/entry-6338.html",
-        "published_jst": "2026-12-24 00:00"
+        "title": "経済財政諮問会議・日本成長戦略会議 合同会議-令和8年12月24日",
+        "summary": "令和８年１２月２４日、高市総理は、総理大臣官邸で令和８年第１９回経済財政諮問会議・第１２回日本成長戦略会議合同会議を開催しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328822.html",
+        "published_jst": "2026-12-24 17:30"
       },
       {
-        "title": "社会保険の適用対象が拡大 対象となる企業は?支援制度もあります",
-        "summary": "パートやアルバイトのかたの医療保険や年金の保障が充実するよう、短時間労働者を対象に、社会保険の適用拡大が進められています。",
-        "url": "https://www.gov-online.go.jp/article/202209/entry-10068.html",
-        "published_jst": "2026-12-24 00:00"
+        "title": "自由民主党・治安・テロ・サイバー犯罪対策本部、情報通信戦略調査会による提言手交-令和8年12月24日",
+        "summary": "令和８年１２月２４日、高市総理は、総理大臣官邸で自由民主党・治安・テロ・サイバー犯罪対策本部、情報通信戦略調査会による提言を受け取りました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328818.html",
+        "published_jst": "2026-12-24 16:30"
       },
       {
-        "title": "第222回臨時国会閉会等についての会見-令和8年12月23日",
-        "summary": "令和８年１２月２３日、高市総理は、総理大臣官邸で第２２２回臨時国会閉会等についての会見を行いました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328761.html",
-        "published_jst": "2026-12-23 20:00"
+        "title": "普天間飛行場負担軽減推進会議-令和8年12月24日",
+        "summary": "令和８年１２月２４日、高市総理は、総理大臣官邸で普天間飛行場負担軽減推進会議に出席しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328815.html",
+        "published_jst": "2026-12-24 16:00"
       },
       {
-        "title": "バリアフリー・ユニバーサルデザイン推進功労者表彰 表彰式-令和8年12月23日",
-        "summary": "令和８年１２月２３日、高市総理は、総理大臣官邸で令和８年度バリアフリー・ユニバーサルデザイン推進功労者表彰 表彰式に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328746.html",
-        "published_jst": "2026-12-23 14:00"
+        "title": "沖縄政策協議会-令和8年12月24日",
+        "summary": "令和８年１２月２４日、高市総理は、総理大臣官邸で沖縄政策協議会に出席しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328811.html",
+        "published_jst": "2026-12-24 15:00"
       }
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-25 01:33",
+    "fetched_at_jst": "2026-12-25 11:12",
     "items": [
       {
         "title": "東京クリスマスマーケット2026 in 芝公園",
@@ -176,30 +176,21 @@
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-25 01:07",
+    "fetched_at_jst": "2026-12-25 11:12",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-24 17:00",
-    "overview": "関東甲信地方は、高気圧に緩やかに覆われていますが、湿った空気の影響を受けている所があります。 東京地方は、晴れとなっています。 ２４日は、高気圧に緩やかに覆われますが、湿った空気の影響を受ける見込みです。このため、晴れで夜遅くは曇りとなるでしょう。 ２５日は、低気圧や前線の影響を受ける見込みです。このため、曇りで朝から夕方は雨となるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。",
+    "report_datetime": "2026-12-25 11:00",
+    "overview": "低気圧が四国付近と房総半島沖にあって、関東甲信地方は湿った空気の影響を受けています。 東京地方は、雨となっています。 ２５日は、低気圧や前線の影響を受ける見込みです。このため、雨で夜は曇りとなるでしょう。伊豆諸島では、雨で雷を伴い非常に激しく降る所がある見込みです。 ２６日は、冬型の気圧配置となりますが、気圧の谷の影響を受ける見込みです。このため、晴れで昼過ぎから曇りとなり、雪の降る所があるでしょう。",
     "today": {
       "date_label": "12月25日（金）",
-      "weather_text": "くもり 朝 から 夕方 雨",
-      "temp_min": 5,
-      "temp_max": 6,
+      "weather_text": "雨 夜 くもり",
+      "temp_min": 6,
+      "temp_max": 9,
       "pops": [
         {
-          "label": "0〜6時",
-          "pop": 20
-        },
-        {
-          "label": "6〜12時",
-          "pop": 90
-        },
-        {
           "label": "12〜18時",
-          "pop": 80,
-          "label2": ""
+          "pop": 80
         },
         {
           "label": "18〜24時",
@@ -212,21 +203,21 @@
     },
     "tomorrow": {
       "date_label": "12月26日（土）",
-      "weather_text": "晴れ 後 くもり",
-      "temp_min": 2,
-      "temp_max": 9,
-      "pop_max": 40,
-      "umbrella": "折りたたみ傘があると安心です",
-      "laundry": "午前中の早めの時間に干すのがおすすめです",
-      "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
+      "weather_text": "晴れ 昼過ぎ から くもり 所により 雪",
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": 20,
+      "umbrella": "傘はほぼ不要です",
+      "laundry": "洗濯物がよく乾きそうです",
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "12月26日（土）",
-        "weather_text": "晴れ 後 くもり",
-        "temp_min": 2,
-        "temp_max": 9,
-        "pop_max": 40
+        "weather_text": "晴れ 昼過ぎ から くもり 所により 雪",
+        "temp_min": null,
+        "temp_max": null,
+        "pop_max": null
       },
       {
         "date_label": "12月27日（日）",
