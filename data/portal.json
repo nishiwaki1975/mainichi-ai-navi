@@ -40,76 +40,46 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-26 01:13",
+    "fetched_at_jst": "2026-12-26 11:03",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
       {
-        "title": "経団連審議員会 高市総理ビデオメッセージ-令和8年12月24日",
-        "summary": "令和８年１２月２４日、高市総理は、経団連審議員会に、ビデオメッセージを発出しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328784.html",
-        "published_jst": "2026-12-24 18:00"
+        "title": "くにおとたみよの政府広報",
+        "summary": "安全保障や防衛力って私たちの暮らしにどう関係するの？政府広報担当「くにおとたみよ」と一緒に、食料・エネルギー・物流など日常を支える7つの課題と日本の備えについて学べる特設サイトです。",
+        "url": "https://www.gov-online.go.jp/tokusyu/kuniototamiyo/index.html",
+        "published_jst": "2026-12-25 19:50"
       },
       {
-        "title": "経済財政諮問会議・日本成長戦略会議 合同会議-令和8年12月24日",
-        "summary": "令和８年１２月２４日、高市総理は、総理大臣官邸で令和８年第１９回経済財政諮問会議・第１２回日本成長戦略会議合同会議を開催しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328822.html",
-        "published_jst": "2026-12-24 17:30"
+        "title": "これは都市伝説ではない-世界を消した主婦-",
+        "summary": "ドラマ「世界を消した主婦」の特集サイト。一人の主婦が謎のアプリを起動したことから始まる物語。",
+        "url": "https://www.gov-online.go.jp/tokusyu/toshidensetsu-dewanai/index.html",
+        "published_jst": "2026-12-25 19:50"
       },
       {
-        "title": "自由民主党・治安・テロ・サイバー犯罪対策本部、情報通信戦略調査会による提言手交-令和8年12月24日",
-        "summary": "令和８年１２月２４日、高市総理は、総理大臣官邸で自由民主党・治安・テロ・サイバー犯罪対策本部、情報通信戦略調査会による提言を受け取りました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328818.html",
-        "published_jst": "2026-12-24 16:30"
+        "title": "#1抑止力ってなに?",
+        "summary": "「毎日平和なのになぜ？」というくにおやたみよの疑問に対し、“戦いを起こさせないために強くなる”という「抑止力」を解説します。",
+        "url": "https://www.gov-online.go.jp/media/commercials/202612/video-328649.html",
+        "published_jst": "2026-12-25 19:45"
       },
       {
-        "title": "普天間飛行場負担軽減推進会議-令和8年12月24日",
-        "summary": "令和８年１２月２４日、高市総理は、総理大臣官邸で普天間飛行場負担軽減推進会議に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328815.html",
-        "published_jst": "2026-12-24 16:00"
+        "title": "#2総合的な国力の強化?",
+        "summary": "世界の厳しい現状を知り「日本はもう鎖国するしかない！」と言い出すたみよ。しかし、食料やエネルギーを海外に頼る日本において、防衛力だけでなく外交力・経済力・技術力・情報力・人材力の「総合的な国力」を強化し、びくともしない社",
+        "url": "https://www.gov-online.go.jp/media/commercials/202612/video-328650.html",
+        "published_jst": "2026-12-25 19:45"
       },
       {
-        "title": "沖縄政策協議会-令和8年12月24日",
-        "summary": "令和８年１２月２４日、高市総理は、総理大臣官邸で沖縄政策協議会に出席しました。",
-        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328811.html",
-        "published_jst": "2026-12-24 15:00"
+        "title": "#3どーしこくと協力?!",
+        "summary": "「日本だけでは国を守れない」という現実に対し、平和とルールを重んじる「同志国」と協力する大切さを紹介します。",
+        "url": "https://www.gov-online.go.jp/media/commercials/202612/video-328651.html",
+        "published_jst": "2026-12-25 19:45"
       }
     ]
   },
   "outings": {
     "fetched_at_jst": "2026-12-25 11:12",
     "items": [
-      {
-        "title": "東京クリスマスマーケット2026 in 芝公園",
-        "date_label": "2026年12月4日（金）〜25日（金）",
-        "time_label": "11:00〜22:00（最終入場受付21:00）",
-        "place": "都立芝公園4号地 御成門駅前広場（港区）",
-        "fee_label": "大人 平日1,000円・土日1,500円（12月24日・25日は2,000円）",
-        "note": "小学生500円、未就学児無料。高さ約14mのクリスマスピラミッドと東京タワーの共演が楽しめます。",
-        "url": "https://tokyochristmas.net/shiba/",
-        "end_date": "2026-12-25"
-      },
-      {
-        "title": "六本木ヒルズ けやき坂イルミネーション「SNOW＆BLUE」",
-        "date_label": "2026年11月5日（木）〜12月25日（金）",
-        "time_label": "点灯 17:00〜22:00",
-        "place": "六本木けやき坂通り（港区）",
-        "fee_label": "無料",
-        "note": "約400mの並木道を約97万灯のLEDが白と青に彩ります。期間中は周辺が大変混雑するため、公共交通機関の利用が案内されています。",
-        "url": "https://www.roppongihills.com/sp/christmashills/102/",
-        "end_date": "2026-12-25"
-      },
-      {
-        "title": "MIDTOWN CHRISTMAS 2026",
-        "date_label": "2026年11月26日（木）〜12月25日（金）",
-        "time_label": "点灯 17:00〜23:00",
-        "place": "東京ミッドタウン ミッドタウン・ガーデン（港区）",
-        "fee_label": "無料（一部コンテンツは有料）",
-        "note": "しゃぼん玉が舞うイルミネーションショーは12月20日まで。「光の散歩道」は2027年2月23日まで楽しめます。",
-        "url": "https://www.tokyo-midtown.com/jp/news/upload/pressrelease_261007.pdf",
-        "end_date": "2026-12-25"
-      },
       {
         "title": "お台場レインボー花火2026",
         "date_label": "2026年12月19日（土）・26日（土）",
@@ -171,31 +141,23 @@
         "end_date": "2027-04-04"
       }
     ],
-    "note": "出典ページの公開を2026年12月25日に確認（9/9件到達）",
+    "note": "2026年12月26日の確認で、出典ページ 4/6 件しか到達できませんでした。確認できていない情報が含まれます。前回の情報を表示しています。",
     "region": "東京都を中心とした首都圏",
-    "stale": false
+    "stale": true
   },
   "weather": {
-    "fetched_at_jst": "2026-12-26 01:13",
+    "fetched_at_jst": "2026-12-26 11:03",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-25 17:00",
-    "overview": "低気圧が関東の東にあって、前線が伊豆諸島付近を通って南西諸島付近にのびています。 東京地方は、曇りや雨となっています。 ２５日は、低気圧や前線の影響を受ける見込みです。このため、雨で夜は曇りとなるでしょう。伊豆諸島では、雨で雷を伴い非常に激しく降る所がある見込みです。 ２６日は、強い冬型の気圧配置となり、関東地方南部から伊豆諸島付近は気圧の谷となる見込みです。このため、晴れで昼過ぎから曇りとなり、雪の降る所があるでしょう。",
+    "report_datetime": "2026-12-26 11:00",
+    "overview": "日本付近は、強い冬型の気圧配置となっています。一方、関東地方南部から伊豆諸島付近は気圧の谷となっています。 東京地方は、曇りで、雨の降っている所があります。 ２６日は、強い冬型の気圧配置となり、関東地方南部から伊豆諸島付近は気圧の谷となる見込みです。このため、曇りで、雪や雨の降る所があるでしょう。伊豆諸島では、雷を伴い雨や雪となる所がある見込みです。 ２７日は、冬型の気圧配置が続く見込みです。このため、晴れるでしょう。伊豆諸島では、雷を伴い雨や雪となる所がある見込みです。",
     "today": {
       "date_label": "12月26日（土）",
-      "weather_text": "晴れ 昼過ぎ から くもり 所により 雪",
-      "temp_min": 5,
-      "temp_max": 8,
+      "weather_text": "くもり 所により 雪か雨",
+      "temp_min": 7,
+      "temp_max": 7,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 10
-        },
-        {
-          "label": "6〜12時",
-          "pop": 10
-        },
         {
           "label": "12〜18時",
           "pop": 20
@@ -205,34 +167,27 @@
           "pop": 20
         }
       ],
-      "umbrella": "傘はほぼ不要です",
-      "laundry": "洗濯物がよく乾きそうです",
+      "umbrella": "折りたたみ傘があると安心です",
+      "laundry": "外干しはおすすめしません。部屋干しが安心です",
       "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
     },
     "tomorrow": {
       "date_label": "12月27日（日）",
       "weather_text": "晴れ",
-      "temp_min": 1,
-      "temp_max": 8,
-      "pop_max": 20,
+      "temp_min": null,
+      "temp_max": null,
+      "pop_max": 10,
       "umbrella": "傘はほぼ不要です",
       "laundry": "洗濯物がよく乾きそうです",
-      "clothing": "コートなど冬物の防寒着で、しっかり暖かくしてください。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
-        "date_label": "12月26日（土）",
-        "weather_text": "晴れ 昼過ぎ から くもり 所により 雪",
+        "date_label": "12月27日（日）",
+        "weather_text": "晴れ",
         "temp_min": null,
         "temp_max": null,
         "pop_max": null
-      },
-      {
-        "date_label": "12月27日（日）",
-        "weather_text": "晴れ",
-        "temp_min": 1,
-        "temp_max": 8,
-        "pop_max": 20
       }
     ],
     "weekend_advice": "土曜は最高9℃の予報です。日曜の朝は1℃まで冷え込むので、暖かい服装で。"
