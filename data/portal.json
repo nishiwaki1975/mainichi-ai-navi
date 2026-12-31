@@ -48,11 +48,17 @@
   },
   "exported_from": "Muse内試作品「まいにちAIナビ」(ai-3) の保存データを 2026-11-02 に書き出したもの",
   "news": {
-    "fetched_at_jst": "2026-12-31 01:48",
+    "fetched_at_jst": "2026-12-31 11:13",
     "stale": false,
     "source_name": "政府広報オンライン",
     "source_url": "https://www.gov-online.go.jp/rss/index.rdf",
     "items": [
+      {
+        "title": "日本取引所グループ大納会-令和8年12月30日",
+        "summary": "令和８年１２月３０日、高市総理は、都内で開催された日本取引所グループ大納会に出席しました。",
+        "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328948.html",
+        "published_jst": "2026-12-30 15:30"
+      },
       {
         "title": "米国によるキューバへの攻撃等についての会見-令和8年12月28日",
         "summary": "令和８年１２月２８日、高市総理は、総理大臣官邸で米国によるキューバへの攻撃等についての会見を行いしました。",
@@ -76,17 +82,11 @@
         "summary": "安全保障や防衛力って私たちの暮らしにどう関係するの？政府広報担当「くにおとたみよ」と一緒に、食料・エネルギー・物流など日常を支える7つの課題と日本の備えについて学べる特設サイトです。",
         "url": "https://www.gov-online.go.jp/tokusyu/kuniototamiyo/index.html",
         "published_jst": "2026-12-25 19:50"
-      },
-      {
-        "title": "これは都市伝説ではない-世界を消した主婦-",
-        "summary": "ドラマ「世界を消した主婦」の特集サイト。一人の主婦が謎のアプリを起動したことから始まる物語。",
-        "url": "https://www.gov-online.go.jp/tokusyu/toshidensetsu-dewanai/index.html",
-        "published_jst": "2026-12-25 19:50"
       }
     ]
   },
   "outings": {
-    "fetched_at_jst": "2026-12-30 13:22",
+    "fetched_at_jst": "2026-12-31 11:13",
     "items": [
       {
         "title": "新年一般参賀",
@@ -159,38 +159,30 @@
         "end_date": "2027-04-04"
       }
     ],
-    "note": "出典ページの公開を2026年12月30日に確認（7/7件到達）",
+    "note": "出典ページの公開を2026年12月31日に確認（7/7件到達）",
     "region": "東京都を中心とした首都圏",
     "stale": false
   },
   "weather": {
-    "fetched_at_jst": "2026-12-31 01:48",
+    "fetched_at_jst": "2026-12-31 11:13",
     "stale": false,
     "source_name": "気象庁",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
-    "report_datetime": "2026-12-30 17:00",
-    "overview": "本州付近は高気圧に覆われています。 東京地方は、晴れています。 ３０日は、高気圧に覆われますが、気圧の谷や湿った空気の影響を受ける見込みです。このため、晴れで夜は曇りとなるでしょう。 ３１日は、気圧の谷や東海道沖に進む前線を伴った低気圧の影響を受ける見込みです。このため、曇りで夜は雨となるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。",
+    "report_datetime": "2026-12-31 11:00",
+    "overview": "関東甲信地方は、高気圧に緩やかに覆われていますが、気圧の谷や湿った空気の影響を受けています。一方、低気圧が四国の南にあり、東北東へ進んでいます。 東京地方は、曇りとなっています。 ３１日は、低気圧が東海道沖に進み、気圧の谷や湿った空気の影響を受ける見込みです。このため、曇りで夜は雨となるでしょう。伊豆諸島では、雨で雷を伴い激しく降る所がある見込みです。 １月１日は、低気圧が日本の東へ進み、強い冬型の気圧配置となりますが、気圧の谷や湿った空気の影響を受ける見込みです。",
     "today": {
       "date_label": "12月31日（木）",
       "weather_text": "くもり 夜 雨",
-      "temp_min": 3,
-      "temp_max": 10,
+      "temp_min": 9,
+      "temp_max": 9,
       "pops": [
-        {
-          "label": "0〜6時",
-          "pop": 10
-        },
-        {
-          "label": "6〜12時",
-          "pop": 0
-        },
         {
           "label": "12〜18時",
           "pop": 20
         },
         {
           "label": "18〜24時",
-          "pop": 70
+          "pop": 80
         }
       ],
       "umbrella": "傘が必要です",
@@ -199,21 +191,21 @@
     },
     "tomorrow": {
       "date_label": "1月1日（金）",
-      "weather_text": "晴れ 一時 雨",
-      "temp_min": 1,
-      "temp_max": 15,
+      "weather_text": "晴れ 時々 くもり 未明 雨",
+      "temp_min": null,
+      "temp_max": null,
       "pop_max": 50,
       "umbrella": "傘が必要です",
       "laundry": "外干しはおすすめしません。部屋干しが安心です",
-      "clothing": "セーターや厚手の上着がおすすめです。"
+      "clothing": "気温に合わせて調整しやすい服装がおすすめです。"
     },
     "weekend": [
       {
         "date_label": "1月2日（土）",
-        "weather_text": "晴れ 時々 くもり",
-        "temp_min": 1,
-        "temp_max": 11,
-        "pop_max": 20
+        "weather_text": "晴れ",
+        "temp_min": 0,
+        "temp_max": 10,
+        "pop_max": 10
       },
       {
         "date_label": "1月3日（日）",
@@ -223,6 +215,6 @@
         "pop_max": 20
       }
     ],
-    "weekend_advice": "土曜は最高11℃の予報です。日曜の朝は2℃まで冷え込むので、暖かい服装で。"
+    "weekend_advice": "土曜は最高10℃の予報です。日曜の朝は2℃まで冷え込むので、暖かい服装で。"
   }
 }
